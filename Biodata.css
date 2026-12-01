@@ -1,0 +1,992 @@
+
+/* =========================================
+   HUDA SYUHADA - BIODATA
+   SOFT PASTEL EDITORIAL SCRAPBOOK DESIGN
+   UPDATED NAVIGATION VERSION
+========================================= */
+
+
+/* =========================================
+   1. ROOT & RESET
+========================================= */
+
+:root {
+    --cream: #F7F1E7;
+    --light-cream: #FFFDF9;
+
+    --dark-brown: #49382F;
+    --brown: #A68B78;
+    --soft-brown: #CBB6A5;
+
+    --pastel-blue: #C5D9E8;
+    --soft-orange: #F2C6A8;
+    --soft-lilac: #D9CBEA;
+    --dusty-pink: #E8C5CE;
+
+    --muted: #85817C;
+    --white: #FFFDF9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 105px;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-brown);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+
+/* =========================================
+   2. COMMON ELEMENTS
+========================================= */
+
+.story-section {
+    padding: 110px 12%;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 5vw, 55px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.section-heading h2 i {
+    color: #9B819D;
+    font-weight: 400;
+}
+
+.heading-description {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 2;
+    margin-top: 16px;
+}
+
+.centered {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.story-hero {
+    min-height: 700px;
+    padding: 80px 12%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(247, 241, 231, 0.78),
+            rgba(247, 241, 231, 0.78)
+        ),
+        url("images/story-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 560px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(65px, 9vw, 120px);
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 28px;
+}
+
+.hero-content h1 span,
+.story-closing h2 span {
+    color: #A68B78;
+}
+
+.hero-subtitle {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.explore-button {
+    display: inline-block;
+    padding: 15px 25px;
+
+    border: 1px solid var(--dark-brown);
+    border-radius: 30px;
+
+    font-size: 12px;
+
+    transition: 0.3s ease;
+}
+
+.explore-button:hover {
+    background: var(--dark-brown);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    width: 350px;
+    height: 450px;
+
+    position: relative;
+    flex-shrink: 0;
+
+    margin-right: 20px;
+}
+
+.hero-image img {
+    border-radius: 180px 180px 5px 5px;
+
+    object-position: center;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow: 12px 12px 0 var(--pastel-blue);
+
+    transition: transform 0.7s ease;
+}
+
+.hero-image:hover img {
+    transform: translateY(-8px);
+}
+
+.hero-decoration {
+    position: absolute;
+    bottom: 65px;
+    left: 48%;
+
+    color: #A68B78;
+    font-size: 48px;
+
+    animation: heartbeat 2s infinite;
+    pointer-events: none;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+
+/* =========================================
+   4. INTRODUCTION
+========================================= */
+
+.intro-content {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+
+    gap: 85px;
+    align-items: center;
+
+    margin-top: 60px;
+}
+
+.intro-image {
+    height: 490px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.intro-image img {
+    border-radius: 5px 150px 5px 5px;
+    object-position: center;
+
+    transition: transform 0.7s ease;
+}
+
+.intro-image:hover img {
+    transform: scale(1.025);
+}
+
+.intro-text {
+    padding: 15px 0;
+}
+
+.small-heading {
+    font-size: 10px;
+    letter-spacing: 3px;
+
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.intro-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 400;
+
+    margin-bottom: 25px;
+}
+
+.intro-text p:not(.small-heading):not(.intro-social-title) {
+    font-size: 15px;
+    color: var(--muted);
+
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+
+/* SOCIAL MEDIA */
+
+.intro-social {
+    margin-top: 30px;
+    padding-top: 22px;
+
+    border-top: 1px solid #DFD4C8;
+}
+
+.intro-social-title {
+    font-size: 9px;
+    letter-spacing: 3px;
+    font-weight: 600;
+
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.intro-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.intro-social-links a {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 11px 19px;
+
+    border: 1px solid var(--soft-brown);
+    border-radius: 30px;
+
+    color: var(--dark-brown);
+    background: var(--white);
+
+    font-size: 11px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+.intro-social-links a:hover {
+    background: var(--dark-brown);
+    border-color: var(--dark-brown);
+
+    color: white;
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   5. PERSONALITY
+========================================= */
+
+.personality {
+    background: #E9E1D7;
+}
+
+.personality-content {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+
+    gap: 80px;
+    align-items: center;
+}
+
+.personality-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    font-weight: 400;
+
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.personality-text h2 i {
+    color: #9B819D;
+}
+
+.personality-text p:not(.eyebrow) {
+    font-size: 14px;
+    line-height: 2;
+
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.personality-image {
+    height: 440px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.personality-image img {
+    border-radius: 5px 150px 5px 5px;
+    transition: transform 0.7s ease;
+}
+
+.personality-image:hover img {
+    transform: scale(1.025);
+}
+
+.personality-quote {
+    max-width: 700px;
+
+    margin: 90px auto 0;
+
+    text-align: center;
+
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 27px;
+
+    color: #8D7892;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   6. FAVOURITE COLOURS
+========================================= */
+
+.favourite-colours {
+    background: var(--light-cream);
+}
+
+.colour-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.colour-card {
+    text-align: center;
+
+    padding: 18px 12px 25px;
+
+    background: var(--cream);
+    border-radius: 5px;
+
+    transition: transform 0.35s ease;
+}
+
+.colour-card:hover {
+    transform: translateY(-7px);
+}
+
+.colour-swatch {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+    margin-bottom: 20px;
+
+    border: 5px solid var(--white);
+
+    box-shadow: 0 5px 18px rgba(73, 56, 47, 0.08);
+}
+
+.colour-swatch.cream {
+    background: #F7F1E7;
+}
+
+.colour-swatch.brown {
+    background: #A68B78;
+}
+
+.colour-swatch.blue {
+    background: #C5D9E8;
+}
+
+.colour-swatch.orange {
+    background: #F2C6A8;
+}
+
+.colour-swatch.lilac {
+    background: #D9CBEA;
+}
+
+.colour-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 400;
+
+    margin-bottom: 8px;
+}
+
+.colour-card p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.colour-note {
+    text-align: center;
+
+    margin-top: 40px;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-style: italic;
+
+    color: #9B819D;
+}
+
+
+/* =========================================
+   7. INTERESTS
+========================================= */
+
+.interests {
+    background: #E9E1D7;
+}
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+    margin-top: 50px;
+}
+
+.interest-card {
+    min-width: 0;
+
+    padding: 25px 23px 30px;
+
+    background: var(--white);
+    border-top: 3px solid var(--pastel-blue);
+
+    transition: transform 0.4s ease;
+}
+
+.interest-card:nth-child(2) {
+    border-top-color: var(--soft-orange);
+}
+
+.interest-card:nth-child(3) {
+    border-top-color: var(--soft-lilac);
+}
+
+.interest-card:nth-child(4) {
+    border-top-color: var(--dusty-pink);
+}
+
+.interest-card:hover {
+    transform: translateY(-8px);
+}
+
+.interest-image {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+
+    margin-bottom: 22px;
+    overflow: hidden;
+}
+
+.interest-image img {
+    transition: transform 0.7s ease;
+}
+
+.interest-card:hover .interest-image img {
+    transform: scale(1.05);
+}
+
+.interest-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 400;
+
+    margin-bottom: 12px;
+}
+
+.interest-card p {
+    font-size: 13px;
+    line-height: 2;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   8. TRAVEL
+========================================= */
+
+.travel {
+    display: grid;
+    grid-template-columns: 0.9fr 1fr;
+
+    gap: 85px;
+    align-items: center;
+
+    background: var(--cream);
+}
+
+.travel-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    font-weight: 400;
+
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.travel-content h2 i {
+    color: #9B819D;
+}
+
+.travel-content p:not(.eyebrow) {
+    font-size: 14px;
+    color: var(--muted);
+
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.travel-note {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #9B819D;
+
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+}
+
+.travel-image {
+    height: 480px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.travel-image img {
+    border-radius: 150px 150px 5px 5px;
+    transition: transform 0.7s ease;
+}
+
+.travel-image:hover img {
+    transform: scale(1.025);
+}
+
+
+/* =========================================
+   9. DREAMS
+========================================= */
+
+.dreams {
+    background: #E5E0EC;
+}
+
+.dreams-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.dream-item {
+    display: flex;
+    gap: 35px;
+
+    padding: 30px 0;
+
+    border-bottom: 1px solid #CEC5D8;
+}
+
+.dream-item > span {
+    flex-shrink: 0;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+
+    color: #8D7892;
+}
+
+.dream-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 400;
+
+    margin-bottom: 10px;
+}
+
+.dream-item p {
+    font-size: 14px;
+    line-height: 2;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   10. CLOSING
+========================================= */
+
+.story-closing {
+    padding: 120px 20px;
+
+    text-align: center;
+    background: #E8DCCF;
+}
+
+.story-closing h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 75px);
+    font-weight: 400;
+
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.story-closing h2 span {
+    color: #9B819D;
+}
+
+.story-closing > p:not(.eyebrow) {
+    max-width: 480px;
+
+    margin: 0 auto 35px;
+
+    font-size: 14px;
+    line-height: 2;
+
+    color: #77685F;
+}
+
+.back-button {
+    display: inline-block;
+
+    padding: 14px 24px;
+
+    border: 1px solid var(--dark-brown);
+    border-radius: 30px;
+
+    font-size: 12px;
+
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background: var(--dark-brown);
+    color: white;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.story-footer {
+    padding: 25px;
+
+    text-align: center;
+
+    background: var(--dark-brown);
+    color: #E9DCD2;
+}
+
+.story-footer p {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   12. TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .story-section {
+        padding: 90px 8%;
+    }
+
+    .story-hero {
+        padding: 70px 8%;
+    }
+
+    .hero-image {
+        width: 290px;
+        height: 400px;
+        margin-right: 10px;
+    }
+
+    .intro-content,
+    .personality-content,
+    .travel {
+        gap: 45px;
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .colour-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================
+   13. MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .story-hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 60px;
+        padding: 80px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 68px;
+    }
+
+    .hero-image {
+        width: min(280px, 85%);
+        height: 360px;
+
+        margin: 0 auto;
+    }
+
+    .hero-decoration {
+        display: none;
+    }
+
+    .story-section {
+        padding: 75px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+    .intro-content,
+    .personality-content,
+    .travel {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .intro-image {
+        height: 390px;
+    }
+
+    .intro-text h3 {
+        font-size: 35px;
+    }
+
+    .intro-text p:not(.small-heading):not(.intro-social-title) {
+        font-size: 15px;
+    }
+
+    .intro-social {
+        margin-top: 25px;
+        padding-top: 20px;
+    }
+
+    .intro-social-links {
+        gap: 10px;
+    }
+
+    .intro-social-links a {
+        padding: 10px 16px;
+        font-size: 10px;
+    }
+
+    .personality-text h2,
+    .travel-content h2 {
+        font-size: 36px;
+    }
+
+    .personality-image,
+    .travel-image {
+        height: 370px;
+    }
+
+    .personality-quote {
+        font-size: 22px;
+        margin-top: 65px;
+    }
+
+    .colour-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .colour-card {
+        padding: 15px 12px 20px;
+    }
+
+    .colour-card h3 {
+        font-size: 18px;
+    }
+
+    .colour-card p {
+        font-size: 10px;
+    }
+
+    .colour-note {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .interest-card {
+        padding: 18px 14px 22px;
+    }
+
+    .interest-image {
+        aspect-ratio: 9 / 16;
+        margin-bottom: 18px;
+    }
+
+    .interest-card h3 {
+        font-size: 18px;
+    }
+
+    .interest-card p {
+        font-size: 13px;
+    }
+
+    .dream-item {
+        gap: 20px;
+    }
+
+    .dream-item p {
+        font-size: 14px;
+    }
+
+    .story-closing {
+        padding: 90px 20px;
+    }
+
+    .story-closing > p:not(.eyebrow) {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   14. SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .colour-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dream-item {
+        gap: 15px;
+    }
+}
+
+
+/* =========================================
+   15. ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--brown);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   16. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

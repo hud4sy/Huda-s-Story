@@ -1,0 +1,1198 @@
+
+/* =========================================
+   HUDA SYUHADA - FEATURED PAGE
+   THE HUDA EDIT
+   SOFT PASTEL EDITORIAL DESIGN
+========================================= */
+
+
+/* =========================================
+   01. ROOT & RESET
+========================================= */
+
+:root {
+    --cream: #F7F3EC;
+    --dark-brown: #49382F;
+    --brown: #70584A;
+    --pink: #D69AAF;
+    --dusty-pink: #E8C5CE;
+    --beige: #E9DFD1;
+    --white: #FFFDF9;
+    --grey: #85817C;
+
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'DM Sans', sans-serif;
+
+    --section-padding: 100px 9%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-brown);
+    font-family: var(--body-font);
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button,
+a {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   02. HERO SECTION
+========================================= */
+
+.featured-hero {
+    position: relative;
+    min-height: 720px;
+    height: 90vh;
+    max-height: 900px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 45px 9%;
+    overflow: hidden;
+
+    background: var(--brown);
+    color: var(--white);
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: 0;
+}
+
+.featured-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(35, 25, 20, 0.78),
+        rgba(35, 25, 20, 0.35)
+    );
+
+    z-index: 1;
+}
+
+.featured-hero-top,
+.featured-hero-title,
+.featured-hero-bottom,
+.hero-decoration {
+    position: relative;
+    z-index: 2;
+}
+
+.featured-hero-top,
+.featured-hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.featured-hero-top span,
+.featured-hero-bottom span,
+.featured-hero-bottom a {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.featured-hero-title {
+    max-width: 850px;
+    margin: auto 0;
+    padding: 70px 0;
+}
+
+.featured-overline,
+.small-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--pink);
+}
+
+.featured-hero-title h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(70px, 11vw, 150px);
+    line-height: 0.88;
+    font-weight: 500;
+    letter-spacing: -5px;
+    margin: 25px 0;
+}
+
+.featured-hero-title h1 span {
+    color: var(--dusty-pink);
+}
+
+.featured-hero-title h1 em {
+    color: var(--white);
+    font-weight: 500;
+}
+
+.featured-subtitle {
+    max-width: 430px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: rgba(255, 253, 249, 0.85);
+}
+
+.featured-hero-bottom a {
+    border-bottom: 1px solid var(--pink);
+    padding-bottom: 8px;
+    transition: 0.3s ease;
+}
+
+.featured-hero-bottom a:hover {
+    color: var(--pink);
+}
+
+.hero-decoration {
+    position: absolute;
+    color: var(--dusty-pink);
+    pointer-events: none;
+}
+
+.hero-star {
+    right: 13%;
+    top: 32%;
+    font-size: 65px;
+}
+
+.hero-heart {
+    right: 24%;
+    bottom: 20%;
+    font-size: 45px;
+}
+
+
+/* =========================================
+   03. INTRODUCTION
+========================================= */
+
+.featured-intro {
+    position: relative;
+    padding: 110px 13%;
+
+    display: grid;
+    grid-template-columns: 0.7fr 1.5fr;
+    gap: 60px;
+
+    background: var(--white);
+}
+
+.intro-label span {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--pink);
+}
+
+.intro-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: 500;
+}
+
+.intro-content h2 em {
+    color: var(--pink);
+}
+
+.intro-content p {
+    max-width: 570px;
+    margin-top: 25px;
+
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2.1;
+}
+
+.intro-decoration {
+    position: absolute;
+    right: 9%;
+    bottom: 35px;
+    font-size: 45px;
+    color: var(--dusty-pink);
+}
+
+
+/* =========================================
+   04. GENERAL SECTION STYLING
+========================================= */
+
+.edit-section {
+    padding: var(--section-padding);
+}
+
+.section-topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(73, 56, 47, 0.18);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--grey);
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+
+    margin: 65px 0 45px;
+}
+
+.section-index {
+    font-family: var(--heading-font);
+    font-size: 45px;
+    color: var(--pink);
+    line-height: 1;
+}
+
+.section-heading h2 {
+    margin-top: 10px;
+
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.section-heading h2 em {
+    color: var(--pink);
+}
+
+
+/* =========================================
+   05. GOALS & DREAMS
+========================================= */
+
+.goals-section {
+    background: var(--cream);
+}
+
+.goals-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.goals-image {
+    height: 490px;
+    overflow: hidden;
+    background: var(--beige);
+    border-radius: 3px;
+}
+
+.goals-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.goals-image:hover img {
+    transform: scale(1.04);
+}
+
+.goals-content {
+    width: 100%;
+}
+
+.goals-list {
+    list-style: none;
+    counter-reset: goals;
+}
+
+.goals-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+
+    padding: 23px 0;
+    border-bottom: 1px solid rgba(73, 56, 47, 0.16);
+}
+
+.goals-list li span {
+    flex-shrink: 0;
+
+    font-family: var(--heading-font);
+    font-size: 24px;
+    color: var(--pink);
+}
+
+.goals-list li p {
+    padding-top: 5px;
+
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--brown);
+}
+
+
+/* =========================================
+   06. INTERESTS
+========================================= */
+
+.interests-section {
+    background: var(--white);
+}
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.interest-card {
+    background: var(--cream);
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.interest-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(73, 56, 47, 0.09);
+}
+
+.interest-image {
+    height: 250px;
+    overflow: hidden;
+    background: var(--beige);
+}
+
+.interest-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.interest-card:hover .interest-image img {
+    transform: scale(1.07);
+}
+
+.interest-info {
+    padding: 25px 20px 28px;
+}
+
+.interest-info span,
+.music-card-content span,
+.travel-card-info span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    color: var(--pink);
+}
+
+.interest-info h3 {
+    margin: 12px 0;
+
+    font-family: var(--heading-font);
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.interest-info p {
+    font-size: 11px;
+    line-height: 1.9;
+    color: var(--grey);
+}
+
+
+/* =========================================
+   07. MUSIC SECTION
+========================================= */
+
+.music-section {
+    background: var(--dark-brown);
+    color: var(--white);
+}
+
+.music-section .section-topline {
+    border-color: rgba(255, 253, 249, 0.2);
+    color: rgba(255, 253, 249, 0.65);
+}
+
+.music-section .section-heading h2 {
+    color: var(--white);
+}
+
+.music-intro {
+    max-width: 520px;
+    margin: -15px 0 40px;
+
+    font-size: 13px;
+    line-height: 2;
+    color: rgba(255, 253, 249, 0.65);
+}
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.music-card {
+    position: relative;
+    min-height: 340px;
+
+    overflow: hidden;
+    background: var(--brown);
+}
+
+.music-card > img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    opacity: 0.65;
+    transition: transform 0.6s ease, opacity 0.4s ease;
+}
+
+.music-card:hover > img {
+    transform: scale(1.07);
+    opacity: 0.85;
+}
+
+.music-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(35, 25, 20, 0.95),
+        rgba(35, 25, 20, 0.05)
+    );
+
+    pointer-events: none;
+}
+
+.music-card-content {
+    position: absolute;
+    z-index: 1;
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+}
+
+.music-card-content span {
+    color: var(--dusty-pink);
+}
+
+.music-card-content h3 {
+    margin: 10px 0;
+
+    font-family: var(--heading-font);
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.music-card-content p {
+    max-width: 260px;
+
+    font-size: 11px;
+    line-height: 1.8;
+    color: rgba(255, 253, 249, 0.75);
+}
+
+
+/* =========================================
+   08. TRAVEL WISHLIST
+========================================= */
+
+.travel-section {
+    background: var(--cream);
+}
+
+.travel-intro {
+    max-width: 570px;
+    margin: -15px 0 40px;
+
+    font-size: 13px;
+    line-height: 2;
+    color: var(--grey);
+}
+
+.travel-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.travel-card {
+    position: relative;
+    min-height: 370px;
+
+    overflow: hidden;
+    background: var(--beige);
+}
+
+.travel-card > img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+.travel-card:hover > img {
+    transform: scale(1.08);
+}
+
+.travel-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(35, 25, 20, 0.88),
+        transparent 65%
+    );
+}
+
+.travel-card-info {
+    position: absolute;
+    z-index: 1;
+
+    left: 20px;
+    right: 15px;
+    bottom: 22px;
+
+    color: var(--white);
+}
+
+.travel-card-info span {
+    color: var(--dusty-pink);
+}
+
+.travel-card-info h3 {
+    margin: 9px 0;
+
+    font-family: var(--heading-font);
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.travel-card-info p {
+    font-size: 11px;
+    color: rgba(255, 253, 249, 0.8);
+}
+
+
+/* =========================================
+   09. FUTURE LETTER
+========================================= */
+
+.future-section {
+    padding: var(--section-padding);
+    background: var(--white);
+}
+
+.future-letter-container {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+
+    perspective: 1200px;
+}
+
+/* LETTER COVER */
+
+.future-letter-cover {
+    position: relative;
+
+    min-height: 440px;
+    padding: 65px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 253, 249, 0.95),
+            rgba(232, 197, 206, 0.55)
+        );
+
+    border: 1px solid rgba(214, 154, 175, 0.55);
+    box-shadow: 0 20px 55px rgba(73, 56, 47, 0.09);
+
+    transition: transform 0.5s ease, opacity 0.4s ease;
+}
+
+.letter-cover-decoration {
+    margin-bottom: 20px;
+    color: var(--pink);
+    font-size: 45px;
+}
+
+.future-letter-cover > p {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--brown);
+}
+
+.future-letter-cover h3 {
+    margin: 25px 0;
+
+    font-family: var(--heading-font);
+    font-size: clamp(45px, 7vw, 75px);
+    font-weight: 500;
+    line-height: 1.05;
+    color: var(--dark-brown);
+}
+
+.future-letter-cover > span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--grey);
+}
+
+.flip-button {
+    margin-top: 35px;
+    padding: 15px 25px;
+
+    border: 1px solid var(--brown);
+    background: var(--dark-brown);
+    color: var(--white);
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    transition: 0.3s ease;
+}
+
+.flip-button:hover {
+    background: var(--pink);
+    border-color: var(--pink);
+    color: var(--dark-brown);
+}
+
+/* LETTER CONTENT */
+
+.future-letter {
+    display: none;
+
+    width: 100%;
+    padding: 45px 55px;
+
+    background: var(--cream);
+    border: 1px solid rgba(214, 154, 175, 0.45);
+    box-shadow: 0 20px 55px rgba(73, 56, 47, 0.1);
+}
+
+/* Open state */
+
+.future-letter-container.is-open .future-letter {
+    display: block;
+    animation: letterReveal 0.6s ease both;
+}
+
+.future-letter-container.is-open .future-letter-cover {
+    display: none;
+}
+
+@keyframes letterReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(73, 56, 47, 0.2);
+}
+
+.letter-header span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--pink);
+}
+
+.letter-close {
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid var(--dusty-pink);
+    border-radius: 50%;
+
+    background: transparent;
+    color: var(--brown);
+
+    transition: 0.3s ease;
+}
+
+.letter-close:hover {
+    background: var(--pink);
+    color: var(--white);
+}
+
+.letter-content {
+    padding: 35px 0;
+}
+
+.letter-content h3 {
+    margin-bottom: 25px;
+
+    font-family: var(--heading-font);
+    font-size: 34px;
+    font-weight: 500;
+    color: var(--dark-brown);
+}
+
+.letter-content p {
+    margin-bottom: 22px;
+
+    font-size: 13px;
+    line-height: 2.1;
+    color: var(--brown);
+    white-space: pre-line;
+}
+
+.letter-signature {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding-top: 20px;
+    border-top: 1px solid rgba(73, 56, 47, 0.18);
+}
+
+.letter-signature span {
+    font-family: var(--heading-font);
+    font-style: italic;
+    color: var(--grey);
+}
+
+.letter-signature strong {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--pink);
+}
+
+.flip-back-button {
+    margin-top: 30px;
+}
+
+
+/* =========================================
+   10. ENDING
+========================================= */
+
+.featured-ending {
+    position: relative;
+    padding: 110px 20px;
+
+    text-align: center;
+    background: var(--beige);
+}
+
+.featured-ending > p {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--grey);
+}
+
+.featured-ending h2 {
+    margin: 30px 0;
+
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 7vw, 78px);
+    line-height: 1.15;
+    font-weight: 500;
+}
+
+.featured-ending h2 em {
+    color: var(--pink);
+}
+
+.featured-ending > a {
+    display: inline-block;
+
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--brown);
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    transition: color 0.3s ease;
+}
+
+.featured-ending > a:hover {
+    color: var(--pink);
+}
+
+.ending-heart {
+    display: block;
+    margin-top: 35px;
+    color: var(--pink);
+    font-size: 35px;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.site-footer {
+    padding: 45px 9%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    text-align: center;
+    background: var(--dark-brown);
+    color: var(--white);
+}
+
+.footer-logo {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.footer-logo span {
+    color: var(--pink);
+}
+
+.site-footer p,
+.site-footer > span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: rgba(255, 253, 249, 0.65);
+}
+
+
+/* =========================================
+   12. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    :root {
+        --section-padding: 85px 6%;
+    }
+
+    .interests-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .travel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .music-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .goals-layout {
+        gap: 35px;
+    }
+
+    .goals-image {
+        height: 420px;
+    }
+}
+
+
+/* =========================================
+   13. RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    :root {
+        --section-padding: 70px 6%;
+    }
+
+    .featured-hero {
+        min-height: 650px;
+        height: 85vh;
+        padding: 30px 6%;
+    }
+
+    .featured-hero-top,
+    .featured-hero-bottom {
+        align-items: flex-start;
+    }
+
+    .featured-hero-top span,
+    .featured-hero-bottom span,
+    .featured-hero-bottom a {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .featured-hero-title h1 {
+        font-size: clamp(65px, 16vw, 105px);
+        letter-spacing: -3px;
+    }
+
+    .featured-subtitle {
+        font-size: 12px;
+    }
+
+    .hero-star {
+        right: 8%;
+        top: 25%;
+        font-size: 40px;
+    }
+
+    .hero-heart {
+        right: 10%;
+        bottom: 25%;
+        font-size: 35px;
+    }
+
+    .featured-intro {
+        padding: 75px 7%;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro-content h2 {
+        font-size: 43px;
+    }
+
+    .section-heading {
+        gap: 15px;
+        margin: 45px 0 35px;
+    }
+
+    .section-index {
+        font-size: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 39px;
+    }
+
+    .section-topline {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .goals-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .goals-image {
+        height: 330px;
+    }
+
+    .interests-grid,
+    .music-grid,
+    .travel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .interest-image {
+        height: 190px;
+    }
+
+    .interest-info {
+        padding: 18px 13px;
+    }
+
+    .interest-info h3 {
+        font-size: 19px;
+    }
+
+    .interest-info p {
+        font-size: 10px;
+    }
+
+    .music-card {
+        min-height: 280px;
+    }
+
+    .music-card-content {
+        left: 15px;
+        right: 12px;
+        bottom: 17px;
+    }
+
+    .music-card-content h3 {
+        font-size: 21px;
+    }
+
+    .music-card-content p {
+        font-size: 10px;
+    }
+
+    .travel-card {
+        min-height: 290px;
+    }
+
+    .travel-card-info {
+        left: 14px;
+        bottom: 17px;
+    }
+
+    .travel-card-info h3 {
+        font-size: 23px;
+    }
+
+    .future-letter {
+        padding: 30px 22px;
+    }
+
+    .future-letter-cover {
+        min-height: 390px;
+    }
+
+    .letter-content h3 {
+        font-size: 29px;
+    }
+
+    .letter-content p {
+        font-size: 12px;
+    }
+
+    .featured-ending {
+        padding: 85px 20px;
+    }
+}
+
+
+/* =========================================
+   14. RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .featured-hero-top,
+    .featured-hero-bottom {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .interests-grid,
+    .music-grid,
+    .travel-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interest-image {
+        height: 250px;
+    }
+
+    .music-card {
+        min-height: 330px;
+    }
+
+    .travel-card {
+        min-height: 350px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .future-letter-cover {
+        padding: 45px 20px;
+    }
+
+    .letter-header span {
+        font-size: 8px;
+    }
+}
+
+
+/* =========================================
+   15. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

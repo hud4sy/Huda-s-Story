@@ -1,0 +1,599 @@
+
+/* =========================================
+   HUDA SYUHADA - FAMILY PAGE
+   SOFT VINTAGE SCRAPBOOK DESIGN
+   MY FAVOURITE PEOPLE EDITION
+========================================= */
+
+
+/* =========================================
+   1. GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: #f8f5ef;
+    color: #49382f;
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* =========================================
+   2. FAMILY HERO
+========================================= */
+
+.family-hero {
+    min-height: 650px;
+    padding: 100px 20px 110px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(248, 245, 239, 0.76),
+            rgba(248, 245, 239, 0.82)
+        ),
+        url("images/collections-hero-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.family-label,
+.small-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #b48776;
+}
+
+.family-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(50px, 8vw, 90px);
+    font-weight: 500;
+    color: #49382f;
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.family-hero h1 em,
+.section-heading h2 em,
+.family-ending h2 em {
+    color: #d69aaf;
+    font-weight: 500;
+}
+
+.family-description {
+    max-width: 600px;
+    font-size: 13px;
+    line-height: 2;
+    color: #85817c;
+    margin-bottom: 20px;
+    white-space: pre-line;
+}
+
+.hero-handwriting {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #b48776;
+    margin-bottom: 30px;
+}
+
+.explore-family {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #49382f;
+    color: #fffdf9;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.explore-family:hover {
+    background: #d69aaf;
+    color: #49382f;
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   3. HERO DECORATIONS
+========================================= */
+
+.hero-decoration {
+    position: absolute;
+    color: #d69aaf;
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+.hero-star {
+    top: 22%;
+    left: 15%;
+    font-size: 45px;
+    transform: rotate(-15deg);
+}
+
+.hero-flower {
+    right: 15%;
+    bottom: 20%;
+    font-size: 55px;
+    color: #c99b83;
+}
+
+.hero-side-note {
+    position: absolute;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #b48776;
+    opacity: 0.85;
+    pointer-events: none;
+}
+
+.side-note-left {
+    left: 9%;
+    bottom: 23%;
+    transform: rotate(-8deg);
+}
+
+.side-note-right {
+    right: 8%;
+    top: 25%;
+    transform: rotate(7deg);
+}
+
+
+/* =========================================
+   4. FAMILY MEMORIES SECTION
+========================================= */
+
+.family-memories {
+    padding: 110px 10%;
+    background: #eee7dc;
+    position: relative;
+    overflow: hidden;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 500;
+    color: #49382f;
+    margin-top: 15px;
+}
+
+.section-description {
+    max-width: 550px;
+    margin: 20px auto;
+    color: #85817c;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.section-handwriting {
+    display: block;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #b48776;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   5. FAMILY PHOTO GRID
+========================================= */
+
+.family-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 35px;
+    align-items: center;
+}
+
+.family-photo {
+    position: relative;
+    background: #fffdf9;
+    padding: 15px 15px 22px;
+    box-shadow: 0 10px 25px rgba(76, 57, 46, 0.12);
+    transition: 0.4s ease;
+}
+
+.family-photo-one {
+    transform: rotate(-3deg);
+}
+
+.family-photo-two {
+    transform: rotate(3deg);
+}
+
+.family-photo-three {
+    transform: rotate(-2deg);
+}
+
+.family-photo-four {
+    transform: rotate(2deg);
+}
+
+.family-photo:not(.family-photo-special):hover {
+    transform: rotate(0deg) translateY(-8px);
+}
+
+.family-photo img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.family-photo > span {
+    display: block;
+    text-align: center;
+    padding-top: 18px;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #70584a;
+}
+
+
+/* =========================================
+   6. SPECIAL PHOTO FOR AYAH
+========================================= */
+
+.family-photo-special {
+    grid-column: span 2;
+    padding: 20px 20px 25px;
+    background: #f1e6e1;
+    border: 1px solid #e4c9c5;
+    transform: rotate(-1deg);
+
+    box-shadow:
+        0 10px 25px rgba(76, 57, 46, 0.12),
+        5px 5px 0 #e5d4cb;
+}
+
+.family-photo-special:hover {
+    transform: rotate(0deg) translateY(-6px);
+}
+
+.special-photo-label {
+    text-align: center;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #b48776;
+    margin-bottom: 15px;
+}
+
+.family-photo-special img {
+    height: 350px;
+    object-position: center;
+    border: 7px solid #fffdf9;
+    box-shadow: 0 5px 15px rgba(76, 57, 46, 0.1);
+}
+
+.special-photo-message {
+    text-align: center;
+    padding: 20px 12px 5px;
+}
+
+.special-photo-title {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-style: italic;
+    color: #70584a;
+    margin-bottom: 10px;
+}
+
+.special-photo-message p {
+    max-width: 480px;
+    margin: 0 auto;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    line-height: 1.5;
+    color: #a47b70;
+}
+
+
+/* =========================================
+   7. FAMILY ENDING
+========================================= */
+
+.family-ending {
+    padding: 110px 20px;
+    text-align: center;
+    background: #f8f5ef;
+    position: relative;
+}
+
+.ending-flower {
+    display: block;
+    font-size: 38px;
+    color: #d69aaf;
+    margin-bottom: 20px;
+}
+
+.family-ending h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 500;
+    line-height: 1.2;
+    color: #49382f;
+    margin: 20px 0;
+}
+
+.family-ending > p:not(.small-label) {
+    max-width: 450px;
+    margin: 0 auto;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #85817c;
+}
+
+.ending-handwriting {
+    display: block;
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+    color: #b48776;
+    margin: 20px 0 30px;
+}
+
+.family-button {
+    display: inline-block;
+    padding: 15px 30px;
+    border: 1px solid #70584a;
+    color: #49382f;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.family-button:hover {
+    background: #49382f;
+    color: #fffdf9;
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   8. FAMILY FOOTER
+========================================= */
+
+.family-footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #49382f;
+    color: #fffdf9;
+}
+
+.footer-logo {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #fffdf9;
+}
+
+.footer-logo span {
+    color: #e8c5ce;
+}
+
+.family-footer p {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #e9dfd1;
+    margin-bottom: 18px;
+}
+
+.family-footer > span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #c9b9aa;
+}
+
+
+/* =========================================
+   9. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .family-memories {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .family-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 25px;
+    }
+
+    .family-photo-special {
+        grid-column: span 2;
+    }
+
+    .family-photo img {
+        height: 260px;
+    }
+
+    .family-photo-special img {
+        height: 330px;
+    }
+
+    .side-note-left {
+        left: 4%;
+    }
+
+    .side-note-right {
+        right: 4%;
+    }
+
+}
+
+
+/* =========================================
+   10. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .family-hero {
+        min-height: 520px;
+        padding: 85px 25px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .family-hero h1 {
+        font-size: 48px;
+    }
+
+    .family-description {
+        font-size: 12px;
+    }
+
+    .hero-star {
+        left: 7%;
+        top: 13%;
+        font-size: 30px;
+    }
+
+    .hero-flower {
+        right: 7%;
+        bottom: 12%;
+        font-size: 35px;
+    }
+
+    .hero-side-note {
+        display: none;
+    }
+
+    .family-memories {
+        padding: 80px 8%;
+    }
+
+    .section-heading {
+        margin-bottom: 45px;
+    }
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+
+    .section-description {
+        font-size: 12px;
+    }
+
+    .family-gallery {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .family-photo,
+    .family-photo-special {
+        grid-column: span 1;
+        max-width: 380px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .family-photo img {
+        height: 270px;
+    }
+
+    .family-photo-special img {
+        height: 280px;
+    }
+
+    .special-photo-title {
+        font-size: 23px;
+    }
+
+    .special-photo-message p {
+        font-size: 21px;
+    }
+
+    .family-ending {
+        padding: 85px 25px;
+    }
+
+    .family-ending h2 {
+        font-size: 42px;
+    }
+
+    .family-ending > p:not(.small-label) {
+        font-size: 12px;
+    }
+
+    .family-button {
+        font-size: 9px;
+        padding: 14px 22px;
+    }
+
+    .family-footer {
+        padding: 35px 15px;
+    }
+
+    .family-footer > span {
+        font-size: 8px;
+    }
+
+}
+
+
+/* =========================================
+   11. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}

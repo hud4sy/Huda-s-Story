@@ -1,0 +1,828 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Collections | Huda Syuhada</title>
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="Collections.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+
+    <!-- =========================================
+         UPDATED NAVIGATION
+    ========================================== -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            HS<span>.</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="navigation"
+            type="button">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="Biodata.html">Biodata</a>
+
+            <a href="Education.html">Education</a>
+
+            <a href="Experience.html">Experience</a>
+
+            <a href="Family.html">Family</a>
+
+            <a href="Gallery.html">Gallery</a>
+
+            <a href="Collections.html" class="active" aria-current="page">
+                Collections
+            </a>
+
+            <a href="Featured.html">Featured</a>
+
+            <a href="Contact.html">Contact</a>
+
+        </nav>
+
+        <a href="Contact.html" class="header-contact">
+            LET'S CONNECT <span class="header-symbol">✧</span>
+        </a>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =========================================
+             COLLECTIONS HERO
+        ========================================== -->
+
+        <section class="collections-hero">
+
+            <div class="hero-decoration hero-star">✳</div>
+            <div class="hero-decoration hero-flower">✿</div>
+
+            <div class="hero-side-note side-note-left">
+                <span>01 /</span>
+                little things matter
+            </div>
+
+            <div class="hero-side-note side-note-right">
+                <span>♡</span>
+                collected with love
+            </div>
+
+            <div class="hero-small-star star-one">✧</div>
+            <div class="hero-small-star star-two">✳</div>
+
+            <p class="collections-label">
+                A LITTLE COLLECTION OF MY LIFE
+            </p>
+
+            <h1>
+                My <em>Collections.</em>
+            </h1>
+
+            <p class="collections-description">
+                Life is made up of little moments.
+                Some are big adventures, while others
+                are simple everyday memories.
+
+                Here are a few moments I wish to keep forever.
+            </p>
+
+            <span class="hero-handwriting">
+                memories make life beautiful ♡
+            </span>
+
+            <a href="#memory-wall" class="explore-memories">
+                EXPLORE MY MEMORIES ↓
+            </a>
+
+        </section>
+
+
+
+        <!-- =========================================
+             MEMORY ALBUMS
+        ========================================== -->
+
+        <section class="memory-wall-section" id="memory-wall">
+
+            <div class="memory-heading">
+
+                <div>
+
+                    <p class="small-label">
+                        MOMENTS CAPTURED IN TIME
+                    </p>
+
+                    <h2>
+                        My Memory <em>Albums.</em>
+                    </h2>
+
+                </div>
+
+                <span class="memory-count">
+                    SIX LITTLE BOOKS OF MEMORIES ♡
+                </span>
+
+            </div>
+
+            <p class="album-intro">
+                Every album holds a different chapter of my life.
+                Open one and take a little look inside.
+            </p>
+
+
+            <div class="album-grid">
+
+
+                <!-- ALBUM 01: FAMILY -->
+
+                <button
+                    class="memory-album album-one"
+                    type="button"
+                    data-album="family">
+
+                    <span class="album-number">01</span>
+                    <span class="album-decor">✿</span>
+
+                    <div class="album-cover-image">
+
+                        <img
+                            src="images/family-cover.jpg"
+                            alt="Family album cover"
+                            loading="lazy">
+
+                    </div>
+
+                    <span class="album-title">
+                        Family Album
+                    </span>
+
+                    <span class="album-subtitle">
+                        my forever home ♡
+                    </span>
+
+                    <span class="album-open-label">
+                        OPEN ALBUM ↗
+                    </span>
+
+                </button>
+
+
+
+                <!-- ALBUM 02: UNIVERSITY -->
+
+                <button
+                    class="memory-album album-two"
+                    type="button"
+                    data-album="university">
+
+                    <span class="album-number">02</span>
+                    <span class="album-decor">✧</span>
+
+                    <div class="album-cover-image">
+
+                        <img
+                            src="images/university-cover.jpg"
+                            alt="University album cover"
+                            loading="lazy">
+
+                    </div>
+
+                    <span class="album-title">
+                        University Diaries
+                    </span>
+
+                    <span class="album-subtitle">
+                        little campus stories
+                    </span>
+
+                    <span class="album-open-label">
+                        OPEN ALBUM ↗
+                    </span>
+
+                </button>
+
+
+
+                <!-- ALBUM 03: CAFE -->
+
+                <button
+                    class="memory-album album-three"
+                    type="button"
+                    data-album="cafe">
+
+                    <span class="album-number">03</span>
+                    <span class="album-decor">♡</span>
+
+                    <div class="album-cover-image">
+
+                        <img
+                            src="images/cafe-cover.jpg"
+                            alt="Cafe album cover"
+                            loading="lazy">
+
+                    </div>
+
+                    <span class="album-title">
+                        Cafe Diaries
+                    </span>
+
+                    <span class="album-subtitle">
+                        coffee & little dates
+                    </span>
+
+                    <span class="album-open-label">
+                        OPEN ALBUM ↗
+                    </span>
+
+                </button>
+
+
+
+                <!-- ALBUM 04: TRAVEL -->
+
+                <button
+                    class="memory-album album-four"
+                    type="button"
+                    data-album="travel">
+
+                    <span class="album-number">04</span>
+                    <span class="album-decor">✿</span>
+
+                    <div class="album-cover-image">
+
+                        <img
+                            src="images/travel-cover.jpg"
+                            alt="Travel album cover"
+                            loading="lazy">
+
+                    </div>
+
+                    <span class="album-title">
+                        Travel Memories
+                    </span>
+
+                    <span class="album-subtitle">
+                        places & adventures
+                    </span>
+
+                    <span class="album-open-label">
+                        OPEN ALBUM ↗
+                    </span>
+
+                </button>
+
+
+
+                <!-- ALBUM 05: FRIENDS -->
+
+                <button
+                    class="memory-album album-five"
+                    type="button"
+                    data-album="friends">
+
+                    <span class="album-number">05</span>
+                    <span class="album-decor">✧</span>
+
+                    <div class="album-cover-image">
+
+                        <img
+                            src="images/friends-cover.jpg"
+                            alt="Friends album cover"
+                            loading="lazy">
+
+                    </div>
+
+                    <span class="album-title">
+                        Friends & Moments
+                    </span>
+
+                    <span class="album-subtitle">
+                        good times together
+                    </span>
+
+                    <span class="album-open-label">
+                        OPEN ALBUM ↗
+                    </span>
+
+                </button>
+
+
+
+                <!-- ALBUM 06: LITTLE THINGS -->
+
+                <button
+                    class="memory-album album-six"
+                    type="button"
+                    data-album="littlethings">
+
+                    <span class="album-number">06</span>
+                    <span class="album-decor">♡</span>
+
+                    <div class="album-cover-image">
+
+                        <img
+                            src="images/littlethings-cover.jpg"
+                            alt="Little things album cover"
+                            loading="lazy">
+
+                    </div>
+
+                    <span class="album-title">
+                        Little Things
+                    </span>
+
+                    <span class="album-subtitle">
+                        bits of everyday life
+                    </span>
+
+                    <span class="album-open-label">
+                        OPEN ALBUM ↗
+                    </span>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 ALBUM VIEWER
+            ========================================== -->
+
+            <div class="album-viewer" id="albumViewer" hidden>
+
+                <div class="album-viewer-header">
+
+                    <div>
+
+                        <p class="small-label">
+                            A LITTLE LOOK INSIDE
+                        </p>
+
+                        <h3 id="openedAlbumTitle">
+                            Family Album
+                        </h3>
+
+                        <span id="openedAlbumSubtitle"></span>
+
+                    </div>
+
+                    <button
+                        class="album-close"
+                        id="closeAlbum"
+                        type="button"
+                        aria-label="Close album">
+                        ✕
+                    </button>
+
+                </div>
+
+                <div
+                    class="album-photo-grid"
+                    id="albumPhotoGrid">
+                </div>
+
+                <p class="album-viewer-note">
+                    collected with love, kept forever ♡
+                </p>
+
+            </div>
+
+
+
+            <!-- DECORATIVE NOTES -->
+
+            <div class="album-wall-note note-one">
+                little things matter ♡
+            </div>
+
+            <div class="album-wall-note note-two">
+                memories to keep forever!
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             COLLECTIONS ENDING
+        ========================================== -->
+
+        <section class="collections-ending">
+
+            <span class="ending-flower">✿</span>
+
+            <p class="small-label">
+                BEFORE YOU GO
+            </p>
+
+            <h2>
+                Some moments<br>
+                become <em>memories.</em>
+            </h2>
+
+            <p>
+                Life may move forward, but the little
+                memories will always have a place
+                in my heart.
+            </p>
+
+            <span class="ending-handwriting">
+                with love, Huda ♡
+            </span>
+
+            <a href="index.html" class="home-button">
+                BACK TO MY LITTLE WORLD ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="collections-footer">
+
+        <a href="index.html" class="footer-logo">
+            HUDA SYUHADA<span>.</span>
+        </a>
+
+        <p>
+            A LITTLE COLLECTION OF MEMORIES.
+        </p>
+
+        <span>
+            © 2026 HUDA SYUHADA. ALL RIGHTS RESERVED.
+        </span>
+
+    </footer>
+
+
+
+    <!-- =========================================
+         BACKGROUND MUSIC
+    ========================================== -->
+
+    <audio id="backgroundMusic" loop>
+
+        <source
+            src="audio/background-music.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <button
+        id="musicButton"
+        class="music-button"
+        type="button"
+        aria-label="Play background music">
+
+        ♫ Play Music
+
+    </button>
+
+
+
+    <!-- =========================================
+         ALBUM JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+        const albumData = {
+
+            family: {
+
+                title: "Family Album",
+
+                subtitle: "My favourite people, my forever home.",
+
+                photos: [
+
+                    {
+                        src: "images/family-photo-1.jpg",
+                        caption: "My favourite people ♡"
+                    },
+
+                    {
+                        src: "images/family-photo-2.jpg",
+                        caption: "Together is my favourite place."
+                    },
+
+                    {
+                        src: "images/family-photo-3.jpg",
+                        caption: "Little moments with my loved ones."
+                    }
+
+                ]
+
+            },
+
+
+            university: {
+
+                title: "University Diaries",
+
+                subtitle: "Making memories between classes and deadlines.",
+
+                photos: [
+
+                    {
+                        src: "images/university-photo-1.jpg",
+                        caption: "A little chapter of university life."
+                    },
+
+                    {
+                        src: "images/university-photo-2.jpg",
+                        caption: "Campus days and lovely memories."
+                    },
+
+                    {
+                        src: "images/university-photo-3.jpg",
+                        caption: "Another page in my university story ♡"
+                    }
+
+                ]
+
+            },
+
+
+            cafe: {
+
+                title: "Cafe Diaries",
+
+                subtitle: "Good food and pretty little places.",
+
+                photos: [
+
+                    {
+                        src: "images/cafe-photo-1.jpg",
+                        caption: "A lovely little cafe moment ♡"
+                    },
+
+                    {
+                        src: "images/cafe-photo-2.jpg",
+                        caption: "Coffee, conversations and good food."
+                    },
+
+                    {
+                        src: "images/cafe-photo-3.jpg",
+                        caption: "Another pretty place to remember."
+                    }
+
+                ]
+
+            },
+
+
+            travel: {
+
+                title: "Travel Memories",
+
+                subtitle: "Collecting places and beautiful experiences.",
+
+                photos: [
+
+                    {
+                        src: "images/travel-photo-1.jpg",
+                        caption: "A little adventure to remember."
+                    },
+
+                    {
+                        src: "images/travel-photo-2.jpg",
+                        caption: "Exploring somewhere new."
+                    },
+
+                    {
+                        src: "images/travel-photo-3.jpg",
+                        caption: "Beautiful places, beautiful memories ♡"
+                    }
+
+                ]
+
+            },
+
+
+            friends: {
+
+                title: "Friends & Moments",
+
+                subtitle: "The people who make ordinary days special.",
+
+                photos: [
+
+                    {
+                        src: "images/friends-photo-1.jpg",
+                        caption: "Good company, good memories ♡"
+                    },
+
+                    {
+                        src: "images/friends-photo-2.jpg",
+                        caption: "Little moments with my favourite people."
+                    },
+
+                    {
+                        src: "images/friends-photo-3.jpg",
+                        caption: "Days made better together."
+                    }
+
+                ]
+
+            },
+
+
+            littlethings: {
+
+                title: "Little Things",
+
+                subtitle: "Nothing special, just moments worth keeping.",
+
+                photos: [
+
+                    {
+                        src: "images/littlethings-photo-1.jpg",
+                        caption: "A little moment from everyday life."
+                    },
+
+                    {
+                        src: "images/littlethings-photo-2.jpg",
+                        caption: "The little things that make me happy."
+                    },
+
+                    {
+                        src: "images/littlethings-photo-3.jpg",
+                        caption: "A memory I want to keep ♡"
+                    }
+
+                ]
+
+            }
+
+        };
+
+
+
+        // =========================================
+        // SELECT ELEMENTS
+        // =========================================
+
+        const albumButtons =
+            document.querySelectorAll(".memory-album");
+
+        const albumViewer =
+            document.getElementById("albumViewer");
+
+        const albumTitle =
+            document.getElementById("openedAlbumTitle");
+
+        const albumSubtitle =
+            document.getElementById("openedAlbumSubtitle");
+
+        const albumPhotoGrid =
+            document.getElementById("albumPhotoGrid");
+
+        const closeAlbum =
+            document.getElementById("closeAlbum");
+
+
+
+        // =========================================
+        // OPEN ALBUM
+        // =========================================
+
+        albumButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const albumName = button.dataset.album;
+
+                const album = albumData[albumName];
+
+                if (!album) return;
+
+
+                // UPDATE ALBUM INFORMATION
+
+                albumTitle.textContent = album.title;
+
+                albumSubtitle.textContent = album.subtitle;
+
+
+                // CLEAR PREVIOUS PHOTOS
+
+                albumPhotoGrid.replaceChildren();
+
+
+                // DISPLAY ALBUM PHOTOS
+
+                album.photos.forEach(photo => {
+
+                    const photoCard =
+                        document.createElement("figure");
+
+                    photoCard.className = "album-photo-card";
+
+
+                    const image =
+                        document.createElement("img");
+
+                    image.src = photo.src;
+
+                    image.alt = photo.caption;
+
+                    image.loading = "lazy";
+
+
+                    const caption =
+                        document.createElement("figcaption");
+
+                    caption.textContent = photo.caption;
+
+
+                    photoCard.append(image, caption);
+
+                    albumPhotoGrid.appendChild(photoCard);
+
+                });
+
+
+                // SHOW ALBUM VIEWER
+
+                albumViewer.hidden = false;
+
+
+                // SCROLL TO ALBUM VIEWER
+
+                albumViewer.scrollIntoView({
+
+                    behavior: "smooth",
+
+                    block: "start"
+
+                });
+
+            });
+
+        });
+
+
+
+        // =========================================
+        // CLOSE ALBUM
+        // =========================================
+
+        closeAlbum.addEventListener("click", () => {
+
+            albumViewer.hidden = true;
+
+            document.getElementById("memory-wall").scrollIntoView({
+
+                behavior: "smooth",
+
+                block: "start"
+
+            });
+
+        });
+
+
+
+    </script>
+
+</body>
+</html>

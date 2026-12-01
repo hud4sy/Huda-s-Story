@@ -1,0 +1,548 @@
+
+/* =========================================
+   HUDA SYUHADA - SHARED NAVIGATION
+   UPDATED VERSION 2026
+========================================= */
+
+
+/* =========================================
+   1. ROOT & RESET
+========================================= */
+
+:root {
+    --cream: #F7F3EC;
+    --dark-brown: #49382F;
+    --brown: #70584A;
+    --pink: #D69AAF;
+    --dusty-pink: #E8C5CE;
+    --beige: #E9DFD1;
+    --white: #FFFDF9;
+
+    --website-font-scale: 1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   2. SHARED HEADER
+========================================= */
+
+.site-header {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    background: var(--cream);
+    border-bottom: 1px solid rgba(73, 56, 47, 0.1);
+
+    position: relative;
+    z-index: 20;
+}
+
+
+/* =========================================
+   3. LOGO
+========================================= */
+
+.site-header .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -2px;
+
+    color: var(--dark-brown);
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.site-header .logo span {
+    color: var(--pink);
+}
+
+
+/* =========================================
+   4. NAVIGATION
+========================================= */
+
+.navigation {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation a {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: .5px;
+
+    color: var(--dark-brown);
+    text-decoration: none;
+    white-space: nowrap;
+
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navigation a::after {
+    content: "";
+
+    width: 0;
+    height: 1px;
+
+    background: var(--pink);
+
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+
+    transition: width 0.3s ease;
+}
+
+.navigation a:hover {
+    color: var(--pink);
+}
+
+.navigation a:hover::after {
+    width: 100%;
+}
+
+.navigation a.active {
+    color: var(--pink);
+}
+
+.navigation a.active::after {
+    width: 100%;
+}
+
+
+/* =========================================
+   5. CONTACT LINK
+========================================= */
+
+.header-contact {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 1px;
+
+    color: #38271F;
+    text-decoration: none;
+
+    border-bottom: 1px solid #38271F;
+    padding-bottom: 5px;
+
+    transition: color 0.3s ease;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.header-contact:hover {
+    color: var(--pink);
+}
+
+.header-symbol {
+    display: inline-block;
+    color: var(--pink);
+    font-size: 15px;
+    transition: transform 0.4s ease;
+}
+
+.header-contact:hover .header-symbol {
+    transform: rotate(90deg) scale(1.2);
+}
+
+
+/* =========================================
+   6. MOBILE MENU BUTTON
+========================================= */
+
+.menu-toggle {
+    display: none;
+
+    border: none;
+    background: none;
+
+    color: #38271F;
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+.navigation a:focus-visible,
+.header-contact:focus-visible,
+.menu-toggle:focus-visible {
+    outline: 2px solid var(--pink);
+    outline-offset: 5px;
+}
+
+
+/* =========================================
+   7. SHARED MUSIC PLAYER
+========================================= */
+
+.music-button {
+    position: fixed !important;
+    bottom: 25px;
+    left: 25px;
+
+    z-index: 2147483000 !important;
+
+    padding: 13px 21px;
+
+    background: var(--dark-brown);
+    color: var(--white);
+
+    border: 1px solid var(--pink);
+    border-radius: 30px;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    pointer-events: auto !important;
+
+    box-shadow: 0 5px 20px rgba(73, 56, 47, 0.15);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.music-button:hover {
+    background: var(--pink);
+    color: var(--dark-brown);
+    transform: translateY(-3px);
+}
+
+.music-button:focus-visible {
+    outline: 2px solid var(--pink);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   8. FONT SIZE CONTROLS
+========================================= */
+
+.font-size-controls {
+    position: fixed !important;
+    bottom: 25px;
+    right: 25px;
+
+    z-index: 2147483001 !important;
+
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 9px 13px;
+
+    background: var(--white);
+    border: 1px solid var(--dusty-pink);
+    border-radius: 30px;
+
+    box-shadow: 0 5px 20px rgba(73, 56, 47, 0.12);
+
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark-brown);
+
+    font-size: 12px !important;
+
+    pointer-events: auto !important;
+    isolation: isolate;
+}
+
+.font-size-controls button {
+    position: relative;
+    z-index: 1;
+
+    min-width: 32px;
+    padding: 6px 10px;
+
+    border: 1px solid var(--pink);
+    border-radius: 20px;
+
+    background: var(--cream);
+    color: var(--dark-brown);
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px !important;
+
+    cursor: pointer !important;
+    pointer-events: auto !important;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.font-size-controls button:hover:not(:disabled) {
+    background: var(--pink);
+    color: var(--white);
+}
+
+.font-size-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed !important;
+}
+
+.font-size-controls button:focus-visible {
+    outline: 2px solid var(--pink);
+    outline-offset: 3px;
+}
+
+.font-size-controls span {
+    min-width: 38px;
+
+    font-size: 12px !important;
+    text-align: center;
+
+    color: var(--dark-brown);
+    pointer-events: none;
+}
+
+
+/* =========================================
+   9. CUSTOM HEART CURSOR
+========================================= */
+
+.has-custom-heart-cursor,
+.has-custom-heart-cursor body,
+.has-custom-heart-cursor body * {
+    cursor: none !important;
+}
+
+.custom-heart-cursor {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+
+    z-index: 2147483647 !important;
+
+    display: block;
+
+    color: var(--pink);
+    font-size: 42px;
+    line-height: 1;
+
+    pointer-events: none !important;
+    opacity: 0;
+
+    transform: translate(-35%, -25%) scale(1);
+
+    transition:
+        opacity 0.15s ease,
+        transform 0.15s ease,
+        color 0.15s ease;
+
+    will-change: left, top, transform;
+
+    text-shadow:
+        0 2px 8px rgba(73, 56, 47, 0.2),
+        0 0 15px rgba(214, 154, 175, 0.4);
+}
+
+.custom-heart-cursor.visible {
+    opacity: 1;
+}
+
+.custom-heart-cursor.hovering {
+    color: #BD829B;
+    transform: translate(-35%, -25%) scale(1.2);
+}
+
+
+/* =========================================
+   10. HEART TRAIL & CLICK EFFECTS
+========================================= */
+
+.cursor-trail,
+.click-heart {
+    position: fixed !important;
+
+    z-index: 2147483002 !important;
+
+    pointer-events: none !important;
+
+    color: var(--pink);
+
+    transform: translate(-50%, -50%);
+
+    will-change: transform, opacity;
+}
+
+.cursor-trail {
+    font-size: 15px;
+    animation: trail-float 0.8s ease-out forwards;
+}
+
+.click-heart {
+    font-size: 21px;
+    animation: click-heart-float 0.8s ease-out forwards;
+}
+
+
+/* =========================================
+   11. HEART ANIMATIONS
+========================================= */
+
+@keyframes trail-float {
+    0% {
+        opacity: 0.9;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -100%) scale(0.3);
+    }
+}
+
+@keyframes click-heart-float {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.7);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(
+                calc(-50% + var(--move-x)),
+                calc(-50% + var(--move-y))
+            )
+            scale(1.5);
+    }
+}
+
+
+/* =========================================
+   12. TABLET & SMALL LAPTOP
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .site-header {
+        padding: 0 5%;
+        min-height: 85px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .header-contact {
+        display: none;
+    }
+
+    .navigation {
+        position: absolute;
+        top: 85px;
+        left: 0;
+
+        width: 100%;
+
+        background: var(--cream);
+
+        padding: 25px 6% 30px;
+
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+
+        border-bottom: 1px solid var(--beige);
+        box-shadow: 0 12px 20px rgba(73, 56, 47, 0.06);
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+}
+
+
+/* =========================================
+   13. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        min-height: 70px;
+        padding: 0 6%;
+    }
+
+    .site-header .logo {
+        font-size: 25px;
+    }
+
+    .menu-toggle {
+        font-size: 25px;
+    }
+
+    .navigation {
+        top: 70px;
+        padding: 25px 7%;
+        gap: 23px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .music-button {
+        bottom: 15px;
+        left: 12px;
+
+        padding: 11px 15px;
+        font-size: 10px;
+    }
+
+    .font-size-controls {
+        bottom: 15px;
+        right: 12px;
+
+        gap: 4px;
+        padding: 7px 9px;
+    }
+
+    .font-size-controls button {
+        padding: 5px 8px;
+        font-size: 10px !important;
+    }
+
+    .font-size-controls span {
+        font-size: 10px !important;
+    }
+}
+
+
+/* =========================================
+   14. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .custom-heart-cursor,
+    .cursor-trail,
+    .click-heart {
+        display: none !important;
+    }
+}

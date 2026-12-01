@@ -1,0 +1,1186 @@
+
+/* =========================================
+   HUDA SYUHADA - CONTACT PAGE
+   THE FINAL NOTE
+   EDITORIAL + PLAYFUL SCRAPBOOK
+   INFINITE SOCIAL MEDIA CAROUSEL
+========================================= */
+
+
+/* =========================================
+   ROOT & RESET
+========================================= */
+
+:root {
+    --cream: #F7F3EC;
+    --dark-brown: #49382F;
+    --brown: #70584A;
+    --pink: #D69AAF;
+    --dusty-pink: #E8C5CE;
+    --beige: #E9DFD1;
+    --grey: #85817C;
+    --white: #FFFDF9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-brown);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.contact-page {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+
+/* =========================================
+   FLOATING DECORATIONS
+========================================= */
+
+.floating-decoration {
+    position: absolute;
+    z-index: -1;
+    color: var(--pink);
+    pointer-events: none;
+    animation: floatingDecor 5s ease-in-out infinite;
+}
+
+.decor-one {
+    top: 170px;
+    left: 8%;
+    font-size: 38px;
+}
+
+.decor-two {
+    top: 290px;
+    right: 12%;
+    font-size: 30px;
+    animation-delay: 1s;
+}
+
+.decor-three {
+    top: 750px;
+    left: 5%;
+    font-size: 22px;
+    animation-delay: 2s;
+}
+
+.decor-four {
+    top: 1150px;
+    right: 7%;
+    font-size: 42px;
+    animation-delay: .5s;
+}
+
+.decor-five {
+    top: 1800px;
+    left: 10%;
+    font-size: 28px;
+    animation-delay: 1.5s;
+}
+
+.decor-six {
+    top: 2300px;
+    right: 10%;
+    font-size: 35px;
+    animation-delay: 2.5s;
+}
+
+@keyframes floatingDecor {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    }
+
+    50% {
+        transform: translateY(-18px) rotate(10deg);
+    }
+}
+
+
+/* =========================================
+   CONTACT HERO
+   WITH BACKGROUND IMAGE
+========================================= */
+
+.contact-hero {
+    min-height: 790px;
+    padding: 150px 8% 100px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(247, 243, 236, 0.76),
+            rgba(247, 243, 236, 0.82)
+        ),
+        url("images/contact-hero-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+.contact-eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    color: var(--brown);
+    margin-bottom: 30px;
+    animation: fadeUp .9s ease both;
+}
+
+.contact-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(65px, 10vw, 135px);
+    line-height: .95;
+    font-weight: 500;
+    letter-spacing: -5px;
+    animation: fadeUp 1s ease both;
+}
+
+.contact-title span {
+    display: block;
+    color: var(--pink);
+    font-style: italic;
+    margin-top: 15px;
+    animation: fadeUp 1.2s ease both;
+}
+
+.hero-divider {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 42px 0 25px;
+}
+
+.hero-divider span {
+    width: 65px;
+    height: 1px;
+    background: var(--pink);
+}
+
+.hero-divider p {
+    color: var(--pink);
+    font-size: 22px;
+    animation: heartBeat 2s ease-in-out infinite;
+}
+
+.contact-intro {
+    max-width: 560px;
+    color: var(--brown);
+    font-size: 15px;
+    line-height: 1.9;
+    animation: fadeUp 1.4s ease both;
+}
+
+.second-intro {
+    margin-top: 8px;
+    animation-delay: .2s;
+}
+
+
+/* SCROLL INDICATOR */
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.scroll-indicator span {
+    font-size: 9px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: var(--grey);
+}
+
+.scroll-line {
+    width: 1px;
+    height: 42px;
+    background: var(--pink);
+    transform-origin: top;
+    animation: scrollLine 1.8s ease-in-out infinite;
+}
+
+@keyframes scrollLine {
+    0%, 100% {
+        transform: scaleY(.35);
+        opacity: .5;
+    }
+
+    50% {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================
+   SOCIAL MEDIA SECTION
+========================================= */
+
+.social-section {
+    padding: 115px 9%;
+    background: var(--white);
+    position: relative;
+}
+
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-label span {
+    font-family: 'Playfair Display', serif;
+    color: var(--pink);
+    font-size: 17px;
+    font-style: italic;
+}
+
+.section-label p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: var(--grey);
+}
+
+.social-heading,
+.letter-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.social-heading em,
+.letter-heading em {
+    color: var(--pink);
+    font-weight: 400;
+}
+
+.social-description {
+    color: var(--grey);
+    font-size: 14px;
+    margin-top: 18px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   INFINITE SOCIAL MEDIA CAROUSEL
+========================================= */
+
+.social-marquee {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    margin-top: 55px;
+
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 5%,
+        black 95%,
+        transparent
+    );
+
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 5%,
+        black 95%,
+        transparent
+    );
+}
+
+.social-track {
+    display: flex;
+    width: max-content;
+    animation: socialInfiniteMove 28s linear infinite;
+    will-change: transform;
+}
+
+.social-marquee:hover .social-track,
+.social-marquee:focus-within .social-track {
+    animation-play-state: paused;
+}
+
+.social-card-group {
+    display: flex;
+    flex-shrink: 0;
+    gap: 22px;
+    padding-right: 22px;
+}
+
+
+/* =========================================
+   SOCIAL CARDS
+========================================= */
+
+.social-card {
+    width: clamp(300px, 42vw, 520px);
+    min-height: 250px;
+    flex-shrink: 0;
+    padding: 30px;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    border: 1px solid rgba(73, 56, 47, .08);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease,
+        background .4s ease;
+}
+
+.instagram-card {
+    background: #F1E4E3;
+}
+
+.tiktok-card {
+    background: #EAE6DE;
+}
+
+.discord-card {
+    background: #E8DFD8;
+}
+
+.email-card {
+    background: #F2E8E9;
+}
+
+.social-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 35px rgba(73, 56, 47, .12);
+}
+
+
+/* SOCIAL CARD TOP */
+
+.social-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255, 253, 249, .65);
+    color: var(--dark-brown);
+    font-size: 27px;
+
+    transition: transform .4s ease;
+}
+
+.social-card:hover .social-icon {
+    transform: rotate(15deg) scale(1.12);
+}
+
+.social-number {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--grey);
+}
+
+
+/* SOCIAL CARD CONTENT */
+
+.social-platform {
+    font-size: 9px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: var(--brown);
+    margin-bottom: 8px;
+}
+
+.social-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.social-caption {
+    font-size: 12px;
+    color: var(--brown);
+    line-height: 1.7;
+}
+
+
+/* SOCIAL ARROW */
+
+.social-arrow {
+    position: absolute;
+    right: 28px;
+    bottom: 25px;
+    font-size: 25px;
+    color: var(--brown);
+    transition: transform .3s ease;
+}
+
+.social-card:hover .social-arrow {
+    transform: translate(5px, -5px);
+}
+
+
+/* INFINITE MOVEMENT */
+
+@keyframes socialInfiniteMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* SOCIAL BOTTOM NOTE */
+
+.social-bottom-note {
+    text-align: center;
+    margin-top: 38px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--grey);
+}
+
+.social-bottom-note span {
+    color: var(--pink);
+    font-size: 15px;
+    margin-left: 5px;
+}
+
+
+/* =========================================
+   LETTER SECTION
+========================================= */
+
+.letter-section {
+    padding: 120px 8% 140px;
+    text-align: center;
+    position: relative;
+}
+
+.letter-section .section-label {
+    justify-content: center;
+}
+
+.letter-heading {
+    margin-top: 12px;
+}
+
+.letter-description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--grey);
+    margin-top: 18px;
+}
+
+.envelope-area {
+    margin-top: 85px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* =========================================
+   ENVELOPE - LAPTOP SIZE
+========================================= */
+
+.envelope {
+    width: 430px;
+    height: 280px;
+    position: relative;
+
+    background: var(--dusty-pink);
+    border-radius: 5px;
+
+    box-shadow: 0 20px 35px rgba(73, 56, 47, .13);
+
+    transition: transform .5s ease;
+}
+
+.envelope:hover {
+    transform: translateY(-5px);
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+
+    background: #DAB2BC;
+    border-radius: 5px;
+
+    z-index: 1;
+}
+
+
+/* =========================================
+   LETTER PAPER - LARGER VERSION
+========================================= */
+
+.letter-paper {
+    position: absolute;
+
+    width: 88%;
+    height: 235px;
+
+    left: 6%;
+    bottom: 10px;
+
+    background: var(--white);
+
+    padding: 26px 28px;
+    text-align: left;
+
+    border-radius: 3px;
+    z-index: 2;
+
+    overflow: hidden;
+
+    transition:
+        transform .8s ease,
+        height .8s ease,
+        box-shadow .8s ease;
+}
+
+.letter-small-title {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    color: var(--pink);
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.letter-paper h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 14px;
+    font-weight: 500;
+}
+
+.letter-paper > p:not(.letter-small-title) {
+    font-size: 11px;
+    line-height: 1.9;
+    color: var(--brown);
+    margin-bottom: 12px;
+}
+
+.letter-ending {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.letter-ending span {
+    color: var(--pink);
+    font-size: 19px;
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   ENVELOPE FRONT
+========================================= */
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+
+    background: #E8C5CE;
+
+    clip-path: polygon(
+        0 0,
+        50% 55%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    border-radius: 5px;
+}
+
+
+/* =========================================
+   ENVELOPE FLAP
+========================================= */
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+
+    background: #D69AAF;
+
+    clip-path: polygon(
+        0 0,
+        50% 58%,
+        100% 0
+    );
+
+    transform-origin: top;
+    transition: transform .8s ease;
+    backface-visibility: hidden;
+}
+
+.envelope-heart {
+    position: absolute;
+    z-index: 5;
+
+    left: 50%;
+    top: 57%;
+
+    transform: translate(-50%, -50%);
+
+    color: var(--white);
+    font-size: 28px;
+
+    transition: opacity .3s ease;
+}
+
+
+/* =========================================
+   OPEN ENVELOPE
+========================================= */
+
+.envelope.is-open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope.is-open .letter-paper {
+    height: 370px;
+    transform: translateY(-205px);
+
+    box-shadow: 0 12px 25px rgba(73, 56, 47, .12);
+
+    z-index: 5;
+}
+
+.envelope.is-open .envelope-heart {
+    opacity: 0;
+}
+
+
+/* =========================================
+   ENVELOPE BUTTON
+========================================= */
+
+.envelope-button {
+    margin-top: 55px;
+    padding: 15px 28px;
+
+    background: var(--dark-brown);
+    border: 1px solid var(--dark-brown);
+
+    color: var(--white);
+
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background .3s ease,
+        color .3s ease,
+        transform .3s ease;
+}
+
+.envelope-button:hover {
+    background: transparent;
+    color: var(--dark-brown);
+    transform: translateY(-4px);
+}
+
+.envelope-button span {
+    margin-left: 8px;
+    color: var(--pink);
+}
+
+.envelope-hint {
+    margin-top: 15px;
+    color: var(--grey);
+    font-size: 11px;
+    font-style: italic;
+}
+
+
+/* =========================================
+   FINAL SIGNATURE SECTION
+========================================= */
+
+.final-section {
+    min-height: 680px;
+    padding: 110px 8%;
+
+    background: var(--beige);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+}
+
+.final-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--brown);
+    margin-bottom: 30px;
+}
+
+.final-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 75px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.final-heading em {
+    color: var(--pink);
+    font-weight: 400;
+}
+
+.final-flower {
+    color: var(--pink);
+    font-size: 35px;
+    margin: 35px 0;
+    animation: flowerSpin 12s linear infinite;
+}
+
+@keyframes flowerSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* SIGNATURE */
+
+.signature-label {
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: var(--grey);
+    margin-bottom: 12px;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 400;
+    font-style: italic;
+    animation: signatureReveal 1.8s ease both;
+}
+
+.signature span {
+    color: var(--pink);
+}
+
+.final-caption {
+    color: var(--brown);
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+.final-heart {
+    color: var(--pink);
+    font-size: 25px;
+    margin-top: 30px;
+    animation: heartBeat 2s ease-in-out infinite;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.contact-footer {
+    min-height: 180px;
+    padding: 40px 8%;
+
+    background: var(--dark-brown);
+    color: var(--cream);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.footer-logo span {
+    color: var(--pink);
+}
+
+.contact-footer p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--dusty-pink);
+    margin-bottom: 13px;
+}
+
+.footer-copy {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #C7B7AC;
+}
+
+
+/* =========================================
+   GENERAL ANIMATIONS
+========================================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+@keyframes signatureReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        letter-spacing: 8px;
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: normal;
+    }
+}
+
+
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.reveal.show-reveal {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .contact-hero {
+        min-height: 700px;
+    }
+
+    .social-section {
+        padding: 90px 7%;
+    }
+
+    .social-card {
+        width: 380px;
+    }
+
+    .letter-section {
+        padding: 100px 7%;
+    }
+
+    .envelope {
+        width: 380px;
+        height: 260px;
+    }
+
+    .letter-paper {
+        height: 220px;
+    }
+
+    .envelope.is-open .letter-paper {
+        height: 350px;
+        transform: translateY(-195px);
+    }
+
+    .final-section {
+        min-height: 600px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        min-height: 680px;
+        padding: 120px 7% 100px;
+
+        background-position: center;
+        background-size: cover;
+    }
+
+    .contact-title {
+        font-size: clamp(54px, 13vw, 78px);
+        letter-spacing: -3px;
+    }
+
+    .contact-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2.5px;
+    }
+
+    .contact-intro {
+        font-size: 13px;
+    }
+
+
+    /* FLOATING DECORATIONS */
+
+    .decor-one {
+        left: 4%;
+        font-size: 25px;
+    }
+
+    .decor-two {
+        right: 5%;
+        font-size: 23px;
+    }
+
+
+    /* SOCIAL CAROUSEL */
+
+    .social-section {
+        padding: 80px 6%;
+    }
+
+    .social-heading,
+    .letter-heading {
+        font-size: 43px;
+    }
+
+    .social-marquee {
+        margin-top: 40px;
+    }
+
+    .social-card-group {
+        gap: 15px;
+        padding-right: 15px;
+    }
+
+    .social-card {
+        width: 280px;
+        min-height: 220px;
+        padding: 25px;
+    }
+
+    .social-card h3 {
+        font-size: 27px;
+    }
+
+    .social-track {
+        animation-duration: 23s;
+    }
+
+    .social-bottom-note {
+        font-size: 8px;
+        line-height: 1.8;
+    }
+
+
+    /* LETTER SECTION */
+
+    .letter-section {
+        padding: 85px 6% 110px;
+    }
+
+    .envelope {
+        width: min(300px, 85vw);
+        height: 205px;
+    }
+
+    .letter-paper {
+        height: 175px;
+        padding: 16px;
+    }
+
+    .letter-small-title {
+        font-size: 7px;
+        margin-bottom: 9px;
+    }
+
+    .letter-paper h3 {
+        font-size: 18px;
+        margin-bottom: 9px;
+    }
+
+    .letter-paper > p:not(.letter-small-title) {
+        font-size: 7.5px;
+        line-height: 1.7;
+        margin-bottom: 7px;
+    }
+
+    .letter-ending span {
+        font-size: 14px;
+    }
+
+    .envelope.is-open .letter-paper {
+        height: 290px;
+        transform: translateY(-165px);
+    }
+
+    .envelope-button {
+        margin-top: 45px;
+        padding: 14px 20px;
+        font-size: 9px;
+    }
+
+
+    /* FINAL SECTION */
+
+    .final-section {
+        min-height: 570px;
+        padding: 90px 6%;
+    }
+
+    .final-heading {
+        font-size: 43px;
+    }
+
+    .signature {
+        font-size: 43px;
+    }
+
+
+    /* FOOTER */
+
+    .contact-footer {
+        min-height: 160px;
+        padding: 35px 6%;
+    }
+
+    .contact-footer p {
+        font-size: 8px;
+        line-height: 1.8;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .social-track {
+        animation: none !important;
+    }
+
+    .social-marquee {
+        overflow-x: auto;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+}

@@ -1,0 +1,964 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Huda Syuhada | Personal Website</title>
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navigation.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME SOCIAL MEDIA ICONS -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================== -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            HS<span>.</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="navigation"
+            type="button">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html" class="active" aria-current="page">
+                Home
+            </a>
+
+            <a href="Biodata.html">Biodata</a>
+
+            <a href="Education.html">Education</a>
+
+            <a href="Experience.html">Experience</a>
+
+            <a href="Family.html">Family</a>
+
+            <a href="Gallery.html">Gallery</a>
+
+            <a href="Collections.html">Collections</a>
+
+            <a href="Featured.html">Featured</a>
+
+            <a href="Contact.html">Contact</a>
+
+        </nav>
+
+        <a href="Contact.html" class="header-contact">
+            LET'S CONNECT <span class="header-symbol">✧</span>
+        </a>
+
+    </header>
+
+
+
+    <!-- =========================================
+         EDITORIAL MARQUEE
+    ========================================== -->
+
+    <div class="marquee-section" aria-label="A little world of mine">
+
+        <div class="marquee-track">
+
+            <div class="marquee-content">
+
+                <span>HUDA SYUHADA</span>
+                <span class="marquee-symbol">✦</span>
+
+                <span>A LITTLE WORLD OF MINE</span>
+                <span class="marquee-symbol">♡</span>
+
+                <span>DREAM BIG</span>
+                <span class="marquee-symbol">✧</span>
+
+                <span>KEEP GROWING</span>
+                <span class="marquee-symbol">✦</span>
+
+                <span>CREATE MEMORIES</span>
+                <span class="marquee-symbol">♡</span>
+
+            </div>
+
+
+            <div class="marquee-content" aria-hidden="true">
+
+                <span>HUDA SYUHADA</span>
+                <span class="marquee-symbol">✦</span>
+
+                <span>A LITTLE WORLD OF MINE</span>
+                <span class="marquee-symbol">♡</span>
+
+                <span>DREAM BIG</span>
+                <span class="marquee-symbol">✧</span>
+
+                <span>KEEP GROWING</span>
+                <span class="marquee-symbol">✦</span>
+
+                <span>CREATE MEMORIES</span>
+                <span class="marquee-symbol">♡</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <main>
+
+
+        <!-- =========================================
+             HERO SECTION
+        ========================================== -->
+
+        <section class="hero-interactive" id="home">
+
+            <div class="hero-intro">
+
+                <p>WELCOME TO MY PERSONAL SPACE</p>
+
+                <span>A LITTLE SPACE THAT TELLS MY STORY.</span>
+
+            </div>
+
+
+            <div class="hero-stage">
+
+                <h1 class="hero-name hero-name-huda">
+                    HUDA
+                </h1>
+
+                <h1 class="hero-name hero-name-syuhada">
+                    SYUHADA<span>.</span>
+                </h1>
+
+
+                <button
+                    class="hero-photo-button"
+                    id="heroPhoto"
+                    type="button"
+                    aria-label="Move photo to reveal my name"
+                    aria-pressed="false">
+
+                    <img
+                        src="images/profile.jpg"
+                        alt="Portrait of Huda Syuhada"
+                        class="hero-photo">
+
+                </button>
+
+
+                <p class="photo-hint" id="photoHint">
+                    CLICK MY PHOTO TO REVEAL MY NAME
+                    <span>♡</span>
+                </p>
+
+            </div>
+
+
+            <div class="hero-bottom">
+
+                <span>CREATIVE SPACE · PERSONAL JOURNEY</span>
+
+                <a href="Biodata.html" class="cute-link">
+
+                    EXPLORE MY STORY
+
+                    <span class="cute-arrow">✧</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             DATE AND GREETING
+        ========================================== -->
+
+        <section class="welcome-strip">
+
+            <div>
+
+                <p class="small-label">
+                    A NEW DAY, A NEW STORY
+                </p>
+
+                <h2 id="greeting">
+                    Hello, welcome!
+                </h2>
+
+            </div>
+
+
+            <div class="date-display">
+
+                <span id="currentDate">
+                    Loading date...
+                </span>
+
+                <strong id="digitalClock">
+                    00:00:00
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             ABOUT / BIODATA INTRODUCTION
+        ========================================== -->
+
+        <section class="about-section" id="about">
+
+            <div class="about-content reveal">
+
+                <p class="small-label">
+                    A LITTLE INTRODUCTION
+                </p>
+
+                <h2>
+                    Get to know<br>
+                    <em><strong>Huda Syuhada.</strong></em>
+                </h2>
+
+                <p class="about-description">
+
+                    Welcome to my little corner of the internet.
+
+                    This website is a reflection of who I am,
+                    the things I enjoy, my experiences and
+                    the little moments that make my journey meaningful.
+
+                </p>
+
+
+                <a href="Biodata.html" class="text-link cute-link">
+
+                    DISCOVER MY STORY
+
+                    <span class="cute-arrow">୨୧</span>
+
+                </a>
+
+            </div>
+
+
+
+            <div class="about-side reveal">
+
+                <div class="about-quote">
+
+                    <span class="quote-mark">“</span>
+
+                    <p>
+                        Every little detail has a story,
+                        and every story deserves a space.
+                    </p>
+
+                    <span class="quote-line"></span>
+
+                    <small>HUDA SYUHADA</small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             TABLE OF CONTENTS
+        ========================================== -->
+
+        <section class="section journey-section" id="journey">
+
+            <div class="section-heading reveal">
+
+                <div>
+
+                    <p class="small-label">
+                        A LITTLE GUIDE TO MY WORLD
+                    </p>
+
+                    <h2>
+                        Explore <em><u>My Website.</u></em>
+                    </h2>
+
+                </div>
+
+
+                <span class="section-number">
+                    CONTENT DIRECTORY · 2026
+                </span>
+
+            </div>
+
+
+
+            <!-- SEARCH AND PAGE COUNTER -->
+
+            <div class="toc-tools">
+
+                <div class="toc-search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="tocSearch"
+                        placeholder="Search a page..."
+                        aria-label="Search website pages">
+
+                </div>
+
+
+                <p class="toc-counter" id="tocCount">
+                    SHOWING 09 OF 09 PAGES
+                </p>
+
+            </div>
+
+
+
+            <!-- TOC TABLE -->
+
+            <div class="toc-table-wrapper">
+
+                <table class="toc-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th scope="col" class="toc-number-heading">
+                                NO.
+                            </th>
+
+                            <th scope="col" class="toc-title-heading">
+                                PAGE TITLE
+                            </th>
+
+                            <th scope="col" class="toc-description-heading">
+                                DESCRIPTION
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+
+                    <tbody id="tocBody">
+
+
+                        <!-- 01 HOME -->
+
+                        <tr class="toc-row"
+                            data-search="home homepage introduction welcome main page">
+
+                            <td class="toc-number">
+                                01
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="index.html">
+
+                                    Home
+
+                                    <span class="toc-category">
+                                        MAIN PAGE
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                A little introduction to who I am and a glimpse into my personal space.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 02 BIODATA -->
+
+                        <tr class="toc-row"
+                            data-search="biodata about me personal background personality profile interests">
+
+                            <td class="toc-number">
+                                02
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Biodata.html">
+
+                                    Biodata
+
+                                    <span class="toc-category">
+                                        PERSONAL PROFILE
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                Get to know my personal background, personality, interests and the person behind this website.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 03 EDUCATION -->
+
+                        <tr class="toc-row"
+                            data-search="education school university academic studies uitm smka tun perak dean list">
+
+                            <td class="toc-number">
+                                03
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Education.html">
+
+                                    Education
+
+                                    <span class="toc-category">
+                                        ACADEMIC JOURNEY
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                Discover my educational background, academic journey and learning milestones.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 04 EXPERIENCE -->
+
+                        <tr class="toc-row"
+                            data-search="experience activities internship choir nasyid school university work experiences">
+
+                            <td class="toc-number">
+                                04
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Experience.html">
+
+                                    Experience
+
+                                    <span class="toc-category">
+                                        MY EXPERIENCES
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                Explore my activities, memorable experiences, achievements and internship journey.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 05 FAMILY -->
+
+                        <tr class="toc-row"
+                            data-search="family parents siblings family members loved ones memories">
+
+                            <td class="toc-number">
+                                05
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Family.html">
+
+                                    Family
+
+                                    <span class="toc-category">
+                                        MY LOVED ONES
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                A special space dedicated to my family and the memories we share together.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 06 GALLERY -->
+
+                        <tr class="toc-row"
+                            data-search="gallery photos pictures photo collection travel friends cafes university memories">
+
+                            <td class="toc-number">
+                                06
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Gallery.html">
+
+                                    Gallery
+
+                                    <span class="toc-category">
+                                        PHOTO GALLERY
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                Browse through photographs and visual moments captured throughout my journey.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 07 COLLECTIONS -->
+
+                        <tr class="toc-row"
+                            data-search="collections albums family university cafe travel friends little things memories">
+
+                            <td class="toc-number">
+                                07
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Collections.html">
+
+                                    Collections
+
+                                    <span class="toc-category">
+                                        MEMORY ALBUMS
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                Explore my personal memory albums filled with family, university, cafes, travels and everyday moments.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 08 FEATURED -->
+
+                        <tr class="toc-row"
+                            data-search="featured stories highlights goals dreams favourite things special moments">
+
+                            <td class="toc-number">
+                                08
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Featured.html">
+
+                                    Featured
+
+                                    <span class="toc-category">
+                                        PERSONAL HIGHLIGHTS
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+                            <td class="toc-description">
+                                Discover selected stories, personal goals, favourite things and special highlights.
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- 09 CONTACT -->
+
+                        <tr class="toc-row"
+                            data-search="contact social media tiktok instagram discord snapchat email connect">
+
+                            <td class="toc-number">
+                                09
+                            </td>
+
+                            <td class="toc-page-title">
+
+                                <a href="Contact.html">
+
+                                    Contact
+
+                                    <span class="toc-category">
+                                        LET'S CONNECT
+                                    </span>
+
+                                    <span class="toc-arrow">↗</span>
+
+                                </a>
+
+                            </td>
+
+
+                            <td class="toc-description">
+
+                                <p class="toc-contact-text">
+                                    Find my social media and connect with me through these platforms.
+                                </p>
+
+
+                                <div class="toc-socials">
+
+                                    <a href="https://www.tiktok.com/@hs00y"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       aria-label="Visit my TikTok"
+                                       title="TikTok">
+
+                                        <i class="fa-brands fa-tiktok"></i>
+
+                                    </a>
+
+
+                                    <a href="https://www.instagram.com/hud4sy/"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       aria-label="Visit my Instagram"
+                                       title="Instagram">
+
+                                        <i class="fa-brands fa-instagram"></i>
+
+                                    </a>
+
+
+                                    <a href="https://discord.gg/5ShUtqqW"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       aria-label="Join my Discord"
+                                       title="Discord">
+
+                                        <i class="fa-brands fa-discord"></i>
+
+                                    </a>
+
+
+                                    <a href="https://snapchat.com/t/sK2KlFaW"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       aria-label="Visit my Snapchat"
+                                       title="Snapchat">
+
+                                        <i class="fa-brands fa-snapchat"></i>
+
+                                    </a>
+
+
+                                    <a href="mailto:hhudsssyuhdaa@gmail.com"
+                                       aria-label="Send me an email"
+                                       title="Email">
+
+                                        <i class="fa-solid fa-envelope"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+
+
+                <!-- NO SEARCH RESULTS -->
+
+                <p class="toc-empty" id="tocEmpty">
+                    No pages found. Try another keyword ♡
+                </p>
+
+            </div>
+
+
+
+            <p class="toc-note">
+
+                A LITTLE DIRECTORY TO HELP YOU EXPLORE MY WORLD
+
+                <span>♡</span>
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================================
+             CONTACT SECTION
+        ========================================== -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="contact-content reveal">
+
+                <p class="small-label">
+                    UNTIL NEXT TIME
+                </p>
+
+                <h2>
+                    Thanks for<br>
+                    stopping <em><strong>by.</strong></em>
+                </h2>
+
+                <p>
+                    Thank you for visiting my personal space.
+                    Hope you enjoyed exploring a little part of my story.
+                </p>
+
+
+                <a href="Contact.html" class="contact-button">
+
+                    LET'S CONNECT
+
+                    <span class="contact-heart">♡</span>
+
+                </a>
+
+            </div>
+
+
+            <div class="contact-decoration">
+                HS.
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="site-footer">
+
+        <a href="index.html" class="footer-logo">
+            HUDA SYUHADA<span>.</span>
+        </a>
+
+        <p>
+            MADE WITH CREATIVITY & A LITTLE BIT OF COFFEE.
+        </p>
+
+        <span>
+            © 2026 HUDA SYUHADA. ALL RIGHTS RESERVED.
+        </span>
+
+    </footer>
+
+
+
+    <!-- =========================================
+         BACKGROUND MUSIC
+    ========================================== -->
+
+    <audio id="backgroundMusic" loop>
+
+        <source
+            src="audio/background-music.mp3"
+            type="audio/mpeg">
+
+        Your browser does not support the audio element.
+
+    </audio>
+
+
+    <button
+        id="musicButton"
+        class="music-button"
+        type="button"
+        aria-label="Play background music">
+
+        ♫ Play Music
+
+    </button>
+
+
+
+    <!-- =========================================
+         TOC SEARCH SCRIPT
+    ========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const searchInput =
+                document.getElementById("tocSearch");
+
+            const tocRows =
+                document.querySelectorAll(".toc-row");
+
+            const countDisplay =
+                document.getElementById("tocCount");
+
+            const emptyMessage =
+                document.getElementById("tocEmpty");
+
+
+            if (
+                !searchInput ||
+                !countDisplay ||
+                !emptyMessage
+            ) {
+                return;
+            }
+
+
+            const totalPages = tocRows.length;
+
+
+            function updateTOC() {
+
+                const keyword =
+                    searchInput.value.toLowerCase().trim();
+
+                let visiblePages = 0;
+
+
+                tocRows.forEach(function (row) {
+
+                    const pageText =
+                        row.textContent.toLowerCase();
+
+                    const searchKeywords = (
+                        row.getAttribute("data-search") || ""
+                    ).toLowerCase();
+
+
+                    const isMatch =
+                        pageText.includes(keyword) ||
+                        searchKeywords.includes(keyword);
+
+
+                    row.hidden = !isMatch;
+
+
+                    if (isMatch) {
+
+                        visiblePages++;
+
+                    }
+
+                });
+
+
+                countDisplay.textContent =
+                    `SHOWING ${String(visiblePages).padStart(2, "0")} OF ${String(totalPages).padStart(2, "0")} PAGES`;
+
+
+                emptyMessage.classList.toggle(
+                    "show",
+                    visiblePages === 0
+                );
+
+            }
+
+
+            searchInput.addEventListener(
+                "input",
+                updateTOC
+            );
+
+
+            updateTOC();
+
+        });
+
+    </script>
+
+
+</body>
+</html>

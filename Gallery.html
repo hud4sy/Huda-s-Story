@@ -1,0 +1,1148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Huda Syuhada</title>
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="Gallery.css">
+    <link rel="stylesheet" href="navigation.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- SHARED JAVASCRIPT -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         SHARED NAVIGATION
+    ====================================== -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            HS<span>.</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="navigation"
+            type="button">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+            <a href="Biodata.html">Biodata</a>
+            <a href="Education.html">Education</a>
+            <a href="Experience.html">Experience</a>
+            <a href="Family.html">Family</a>
+            <a href="Gallery.html" class="active" aria-current="page">Gallery</a>
+            <a href="Collections.html">Collections</a>
+            <a href="Featured.html">Featured</a>
+            <a href="Contact.html">Contact</a>
+
+        </nav>
+
+        <a href="Contact.html" class="header-contact">
+            LET'S CONNECT <span class="header-symbol">✧</span>
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================
+             01 / GALLERY HERO
+        ====================================== -->
+
+        <section class="gallery-hero">
+
+            <div class="gallery-hero-top">
+                <span>PERSONAL ARCHIVE · NO. 006</span>
+                <span>MEMORIES WORTH KEEPING ♡</span>
+            </div>
+
+            <div class="gallery-hero-content">
+
+                <p class="gallery-eyebrow">
+                    A LITTLE COLLECTION OF
+                </p>
+
+                <h1>
+                    A Gallery of<br>
+                    <em>Little Moments.</em>
+                </h1>
+
+                <p class="gallery-hero-description">
+                    A collection of photographs, favourite places,
+                    familiar faces and little memories that mean
+                    something to me.
+                </p>
+
+                <a href="#memory-gallery" class="gallery-explore-button">
+                    EXPLORE MY GALLERY <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="gallery-hero-bottom">
+                <span>CAPTURED MOMENTS · HUDA SYUHADA</span>
+                <span>EST. 2026</span>
+            </div>
+
+            <span class="gallery-hero-decoration gallery-decoration-one">✳</span>
+            <span class="gallery-hero-decoration gallery-decoration-two">♡</span>
+            <span class="gallery-hero-decoration gallery-decoration-three">✧</span>
+
+        </section>
+
+
+        <!-- =====================================
+             02 / INTRODUCTION
+        ====================================== -->
+
+        <section class="gallery-intro">
+
+            <div class="gallery-intro-label">
+                <span>01 / THROUGH MY LENS</span>
+            </div>
+
+            <div class="gallery-intro-content">
+
+                <div class="gallery-intro-heading">
+
+                    <p class="gallery-small-label">
+                        EVERY PICTURE TELLS A STORY
+                    </p>
+
+                    <h2>
+                        Moments may pass,<br>
+                        <em>but memories stay.</em>
+                    </h2>
+
+                </div>
+
+                <div class="gallery-intro-text">
+
+                    <p>
+                        Some moments are too special to be forgotten.
+                        Whether it is a day spent with family, a
+                        spontaneous outing with friends, a beautiful
+                        place or simply an ordinary day, every picture
+                        holds a little story.
+                    </p>
+
+                    <p>
+                        This gallery is where I keep some of those
+                        moments. A small reminder of the places
+                        I have been, the people I have met and
+                        the memories I have collected along the way.
+                    </p>
+
+                    <span class="gallery-handwriting">
+                        little moments, lovely memories ♡
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="gallery-intro-bottom">
+                <span>PHOTOGRAPHS & LITTLE STORIES</span>
+                <span>୨୧</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             03 / MEMORY GALLERY
+        ====================================== -->
+
+        <section class="memory-gallery-section" id="memory-gallery">
+
+            <div class="gallery-section-topline">
+                <span>02 / THE MEMORY COLLECTION</span>
+                <span>A FEW PIECES OF MY WORLD</span>
+            </div>
+
+            <div class="gallery-section-heading">
+
+                <div>
+                    <p class="gallery-small-label">
+                        A COLLECTION OF MOMENTS
+                    </p>
+
+                    <h2>
+                        The Memory <em>Gallery.</em>
+                    </h2>
+                </div>
+
+                <p class="gallery-heading-note">
+                    Scroll through the little things
+                    that make life memorable.
+                </p>
+
+            </div>
+
+
+            <!-- GALLERY FILTERS -->
+
+            <div class="gallery-filter-container">
+
+                <button
+                    class="gallery-filter active"
+                    type="button"
+                    data-filter="all"
+                    aria-pressed="true">
+
+                    All Memories
+
+                </button>
+
+                <button
+                    class="gallery-filter"
+                    type="button"
+                    data-filter="people"
+                    aria-pressed="false">
+
+                    People
+
+                </button>
+
+                <button
+                    class="gallery-filter"
+                    type="button"
+                    data-filter="places"
+                    aria-pressed="false">
+
+                    Places
+
+                </button>
+
+                <button
+                    class="gallery-filter"
+                    type="button"
+                    data-filter="little-things"
+                    aria-pressed="false">
+
+                    Little Things
+
+                </button>
+
+            </div>
+
+
+            <!-- GALLERY GRID -->
+
+            <div class="gallery-grid" id="galleryGrid">
+
+
+                <!-- PHOTO 01 -->
+
+                <article class="gallery-item"
+                    data-category="people"
+                    data-index="0">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 1">
+
+                        <div class="gallery-photo-frame photo-tilt-left">
+
+                            <img
+                                src="images/gallery-01.jpg"
+                                alt="A special moment with people I cherish"
+                                loading="lazy">
+
+                            <span class="photo-number">01</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PEOPLE</span>
+                            <h3>My Favourite People</h3>
+                            <p>Moments worth keeping ♡</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 02 -->
+
+                <article class="gallery-item"
+                    data-category="places"
+                    data-index="1">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 2">
+
+                        <div class="gallery-photo-frame photo-tilt-right">
+
+                            <img
+                                src="images/gallery-02.jpg"
+                                alt="A memorable place"
+                                loading="lazy">
+
+                            <span class="photo-number">02</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PLACES</span>
+                            <h3>Forever Family Person </h3>
+                            <p>Somewhere along the way.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 03 -->
+
+                <article class="gallery-item"
+                    data-category="people"
+                    data-index="2">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 3">
+
+                        <div class="gallery-photo-frame photo-tilt-left">
+
+                            <img
+                                src="images/gallery-03.jpg"
+                                alt="A happy moment with friends"
+                                loading="lazy">
+
+                            <span class="photo-number">03</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PEOPLE</span>
+                            <h3>Love Diaries</h3>
+                            <p>Good times, good company.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 04 -->
+
+                <article class="gallery-item"
+                    data-category="little-things"
+                    data-index="3">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 4">
+
+                        <div class="gallery-photo-frame photo-tilt-right">
+
+                            <img
+                                src="images/gallery-04.jpg"
+                                alt="A little everyday memory"
+                                loading="lazy">
+
+                            <span class="photo-number">04</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>LITTLE THINGS</span>
+                            <h3>Simple Happiness</h3>
+                            <p>The little things in life.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 05 -->
+
+                <article class="gallery-item"
+                    data-category="places"
+                    data-index="4">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 5">
+
+                        <div class="gallery-photo-frame photo-tilt-left">
+
+                            <img
+                                src="images/gallery-05.jpg"
+                                alt="A travel memory"
+                                loading="lazy">
+
+                            <span class="photo-number">05</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PLACES</span>
+                            <h3>Little Adventures</h3>
+                            <p>Collecting places, not things.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 06 -->
+
+                <article class="gallery-item"
+                    data-category="people"
+                    data-index="5">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 6">
+
+                        <div class="gallery-photo-frame photo-tilt-right">
+
+                            <img
+                                src="images/gallery-06.jpg"
+                                alt="A memorable family or friends moment"
+                                loading="lazy">
+
+                            <span class="photo-number">06</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PEOPLE</span>
+                            <h3>Days Together</h3>
+                            <p>Memories made together.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 07 -->
+
+                <article class="gallery-item"
+                    data-category="little-things"
+                    data-index="6">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 7">
+
+                        <div class="gallery-photo-frame photo-tilt-left">
+
+                            <img
+                                src="images/gallery-07.jpg"
+                                alt="A favourite little detail"
+                                loading="lazy">
+
+                            <span class="photo-number">07</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>LITTLE THINGS</span>
+                            <h3>Little Details</h3>
+                            <p>Worth capturing.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 08 -->
+
+                <article class="gallery-item"
+                    data-category="places"
+                    data-index="7">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 8">
+
+                        <div class="gallery-photo-frame photo-tilt-right">
+
+                            <img
+                                src="images/gallery-08.jpg"
+                                alt="A beautiful place visited"
+                                loading="lazy">
+
+                            <span class="photo-number">08</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PLACES</span>
+                            <h3>Somewhere Beautiful</h3>
+                            <p>A view to remember.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 09 -->
+
+                <article class="gallery-item"
+                    data-category="people"
+                    data-index="8">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 9">
+
+                        <div class="gallery-photo-frame photo-tilt-left">
+
+                            <img
+                                src="images/gallery-09.jpg"
+                                alt="A university memory"
+                                loading="lazy">
+
+                            <span class="photo-number">09</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PEOPLE</span>
+                            <h3>University Memories</h3>
+                            <p>Another chapter of life.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 10 -->
+
+                <article class="gallery-item"
+                    data-category="little-things"
+                    data-index="9">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 10">
+
+                        <div class="gallery-photo-frame photo-tilt-right">
+
+                            <img
+                                src="images/gallery-10.jpg"
+                                alt="A cafe or food memory"
+                                loading="lazy">
+
+                            <span class="photo-number">10</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>LITTLE THINGS</span>
+                            <h3>Cafe Moments</h3>
+                            <p>A little coffee break.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 11 -->
+
+                <article class="gallery-item"
+                    data-category="places"
+                    data-index="10">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 11">
+
+                        <div class="gallery-photo-frame photo-tilt-left">
+
+                            <img
+                                src="images/gallery-11.jpg"
+                                alt="A memorable trip"
+                                loading="lazy">
+
+                            <span class="photo-number">11</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>PLACES</span>
+                            <h3>Travel Memories</h3>
+                            <p>More places to explore.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PHOTO 12 -->
+
+                <article class="gallery-item"
+                    data-category="little-things"
+                    data-index="11">
+
+                    <button
+                        class="gallery-photo-button"
+                        type="button"
+                        aria-label="View memory 12">
+
+                        <div class="gallery-photo-frame photo-tilt-right">
+
+                            <img
+                                src="images/gallery-12.jpg"
+                                alt="A favourite captured moment"
+                                loading="lazy">
+
+                            <span class="photo-number">12</span>
+
+                        </div>
+
+                        <div class="gallery-photo-caption">
+                            <span>LITTLE THINGS</span>
+                            <h3>One for the Album</h3>
+                            <p>A memory to look back on.</p>
+                        </div>
+
+                    </button>
+
+                </article>
+
+
+            </div>
+
+            <p class="gallery-grid-note">
+                CLICK ANY PHOTO TO TAKE A CLOSER LOOK ♡
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             04 / GALLERY LIGHTBOX
+        ====================================== -->
+
+        <div
+            class="gallery-lightbox"
+            id="galleryLightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Photo viewer"
+            aria-hidden="true"
+            hidden>
+
+            <button
+                class="lightbox-close"
+                id="lightboxClose"
+                type="button"
+                aria-label="Close photo viewer">
+
+                ✕
+
+            </button>
+
+            <button
+                class="lightbox-arrow lightbox-previous"
+                id="lightboxPrevious"
+                type="button"
+                aria-label="Previous photo">
+
+                ‹
+
+            </button>
+
+            <div class="lightbox-content">
+
+                <div class="lightbox-image-wrap">
+
+                    <img
+                        src=""
+                        alt=""
+                        id="lightboxImage">
+
+                </div>
+
+                <div class="lightbox-caption">
+
+                    <span id="lightboxCategory">
+                        MEMORY
+                    </span>
+
+                    <h3 id="lightboxTitle">
+                        A Little Memory
+                    </h3>
+
+                    <p id="lightboxDescription">
+                        A moment worth remembering.
+                    </p>
+
+                    <span
+                        class="lightbox-counter"
+                        id="lightboxCounter">
+
+                        01 / 12
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <button
+                class="lightbox-arrow lightbox-next"
+                id="lightboxNext"
+                type="button"
+                aria-label="Next photo">
+
+                ›
+
+            </button>
+
+        </div>
+
+
+        <!-- =====================================
+             05 / CLOSING SECTION
+        ====================================== -->
+
+        <section class="gallery-ending">
+
+            <div class="gallery-ending-decoration">♡</div>
+
+            <p>EVERY MOMENT HAS A STORY</p>
+
+            <h2>
+                Keep the memories.<br>
+                <em>Keep the moments.</em>
+            </h2>
+
+            <span>
+                A LITTLE GALLERY BY HUDA SYUHADA
+            </span>
+
+            <a href="index.html">
+                BACK TO HOMEPAGE ↑
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <a href="index.html" class="footer-logo">
+            HUDA SYUHADA<span>.</span>
+        </a>
+
+        <p>
+            MADE WITH CREATIVITY & A LITTLE BIT OF COFFEE.
+        </p>
+
+        <span>
+            © 2026 HUDA SYUHADA. ALL RIGHTS RESERVED.
+        </span>
+
+    </footer>
+
+
+    <!-- =====================================
+         BACKGROUND MUSIC
+    ====================================== -->
+
+    <audio id="backgroundMusic" loop preload="metadata">
+
+        <source
+            src="audio/background-music.mp3"
+            type="audio/mpeg">
+
+        Your browser does not support the audio element.
+
+    </audio>
+
+    <button
+        id="musicButton"
+        class="music-button"
+        type="button"
+        aria-label="Play or pause background music"
+        aria-pressed="false">
+
+        ♫ Play Music
+
+    </button>
+
+
+    <!-- =====================================
+         GALLERY FILTER & LIGHTBOX JAVASCRIPT
+    ====================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const galleryItems = Array.from(
+                document.querySelectorAll(".gallery-item")
+            );
+
+            const filterButtons = document.querySelectorAll(
+                ".gallery-filter"
+            );
+
+            const lightbox = document.getElementById(
+                "galleryLightbox"
+            );
+
+            const lightboxImage = document.getElementById(
+                "lightboxImage"
+            );
+
+            const lightboxCategory = document.getElementById(
+                "lightboxCategory"
+            );
+
+            const lightboxTitle = document.getElementById(
+                "lightboxTitle"
+            );
+
+            const lightboxDescription = document.getElementById(
+                "lightboxDescription"
+            );
+
+            const lightboxCounter = document.getElementById(
+                "lightboxCounter"
+            );
+
+            const closeButton = document.getElementById(
+                "lightboxClose"
+            );
+
+            const previousButton = document.getElementById(
+                "lightboxPrevious"
+            );
+
+            const nextButton = document.getElementById(
+                "lightboxNext"
+            );
+
+            let visibleItems = galleryItems.slice();
+            let currentIndex = 0;
+            let lastFocusedElement = null;
+
+
+            /* =====================================
+               FILTER GALLERY
+            ====================================== */
+
+            filterButtons.forEach(function (button) {
+
+                button.addEventListener("click", function () {
+
+                    const selectedFilter =
+                        button.dataset.filter;
+
+                    filterButtons.forEach(function (item) {
+
+                        item.classList.remove("active");
+
+                        item.setAttribute(
+                            "aria-pressed",
+                            "false"
+                        );
+
+                    });
+
+                    button.classList.add("active");
+
+                    button.setAttribute(
+                        "aria-pressed",
+                        "true"
+                    );
+
+                    visibleItems = [];
+
+                    galleryItems.forEach(function (item) {
+
+                        const category = item.dataset.category;
+
+                        const shouldShow =
+                            selectedFilter === "all" ||
+                            category === selectedFilter;
+
+                        item.hidden = !shouldShow;
+
+                        if (shouldShow) {
+                            visibleItems.push(item);
+                        }
+
+                    });
+
+                });
+
+            });
+
+
+            /* =====================================
+               UPDATE LIGHTBOX CONTENT
+            ====================================== */
+
+            function updateLightbox() {
+
+                if (!visibleItems.length) return;
+
+                const item = visibleItems[currentIndex];
+
+                const image = item.querySelector("img");
+
+                const caption = item.querySelector(
+                    ".gallery-photo-caption"
+                );
+
+                const category = caption.querySelector("span");
+
+                const title = caption.querySelector("h3");
+
+                const description = caption.querySelector("p");
+
+                lightboxImage.src = image.src;
+
+                lightboxImage.alt = image.alt;
+
+                lightboxCategory.textContent =
+                    category.textContent;
+
+                lightboxTitle.textContent =
+                    title.textContent;
+
+                lightboxDescription.textContent =
+                    description.textContent;
+
+                lightboxCounter.textContent =
+                    String(currentIndex + 1).padStart(2, "0") +
+                    " / " +
+                    String(visibleItems.length).padStart(2, "0");
+
+            }
+
+
+            /* =====================================
+               OPEN LIGHTBOX
+            ====================================== */
+
+            function openLightbox(index) {
+
+                if (!visibleItems.length) return;
+
+                currentIndex = index;
+
+                lastFocusedElement = document.activeElement;
+
+                updateLightbox();
+
+                lightbox.hidden = false;
+
+                lightbox.setAttribute(
+                    "aria-hidden",
+                    "false"
+                );
+
+                document.body.classList.add(
+                    "lightbox-open"
+                );
+
+                closeButton.focus();
+
+            }
+
+
+            /* =====================================
+               CLOSE LIGHTBOX
+            ====================================== */
+
+            function closeLightbox() {
+
+                lightbox.hidden = true;
+
+                lightbox.setAttribute(
+                    "aria-hidden",
+                    "true"
+                );
+
+                document.body.classList.remove(
+                    "lightbox-open"
+                );
+
+                lightboxImage.src = "";
+
+                if (
+                    lastFocusedElement &&
+                    document.contains(lastFocusedElement)
+                ) {
+                    lastFocusedElement.focus();
+                }
+
+            }
+
+
+            /* =====================================
+               NEXT PHOTO
+            ====================================== */
+
+            function showNextPhoto() {
+
+                if (!visibleItems.length) return;
+
+                currentIndex =
+                    (currentIndex + 1) % visibleItems.length;
+
+                updateLightbox();
+
+            }
+
+
+            /* =====================================
+               PREVIOUS PHOTO
+            ====================================== */
+
+            function showPreviousPhoto() {
+
+                if (!visibleItems.length) return;
+
+                currentIndex =
+                    (currentIndex - 1 + visibleItems.length) %
+                    visibleItems.length;
+
+                updateLightbox();
+
+            }
+
+
+            /* =====================================
+               CLICK GALLERY PHOTOS
+            ====================================== */
+
+            galleryItems.forEach(function (item) {
+
+                const photoButton = item.querySelector(
+                    ".gallery-photo-button"
+                );
+
+                photoButton.addEventListener("click", function () {
+
+                    const index = visibleItems.indexOf(item);
+
+                    if (index !== -1) {
+                        openLightbox(index);
+                    }
+
+                });
+
+            });
+
+
+            /* =====================================
+               LIGHTBOX BUTTONS
+            ====================================== */
+
+            closeButton.addEventListener(
+                "click",
+                closeLightbox
+            );
+
+            nextButton.addEventListener(
+                "click",
+                showNextPhoto
+            );
+
+            previousButton.addEventListener(
+                "click",
+                showPreviousPhoto
+            );
+
+
+            /* =====================================
+               CLICK OUTSIDE IMAGE TO CLOSE
+            ====================================== */
+
+            lightbox.addEventListener("click", function (event) {
+
+                if (event.target === lightbox) {
+                    closeLightbox();
+                }
+
+            });
+
+
+            /* =====================================
+               KEYBOARD CONTROLS
+            ====================================== */
+
+            document.addEventListener("keydown", function (event) {
+
+                if (lightbox.hidden) return;
+
+                if (event.key === "Escape") {
+                    closeLightbox();
+                }
+
+                if (event.key === "ArrowRight") {
+                    showNextPhoto();
+                }
+
+                if (event.key === "ArrowLeft") {
+                    showPreviousPhoto();
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
